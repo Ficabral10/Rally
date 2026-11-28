@@ -1,5 +1,95 @@
 [
  {
+  "id": "y-3b1b-llm-facts",
+  "type": "yt",
+  "yt": "9-Jl0dxWQs8",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8",
+  "headline": "How might LLMs store facts? The MLP block, up close",
+  "kicker": "MLE · DEEP LEARNING",
+  "published": "2024-08-31T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "3Blue1Brown"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch how a few matrix steps can encode Michael Jordan plays basketball"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "3Blue1Brown",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (rosetta.to archive)",
+   "url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-cosine"
+  },
+  "addedAt": "2026-11-28T21:44:23Z"
+ },
+ {
+  "id": "y-fs-surrealdb",
+  "type": "yt",
+  "yt": "C7WFwgDRStM",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=C7WFwgDRStM",
+  "headline": "SurrealDB in 100 seconds",
+  "kicker": "SWE · DATABASES",
+  "published": "2022-09-15T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 167,
+    "cue": "One database that wants to be SQL, document and graph at once"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (rosetta.to archive)",
+   "url": "https://www.youtube.com/watch?v=C7WFwgDRStM"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "ds-null"
+  },
+  "addedAt": "2026-11-28T21:44:23Z"
+ },
+ {
   "id": "y-cftv-typescript",
   "type": "yt",
   "yt": "gmupEp468lY",
