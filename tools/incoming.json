@@ -1,226 +1,228 @@
 {
  "clips": [
   {
-   "id": "y-fs-cpu",
+   "id": "y-sq-rl-nn-concepts",
    "type": "yt",
-   "yt": "vqs_0W-MSB0",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=vqs_0W-MSB0",
-   "headline": "How a CPU works, from transistors to Apple's M1",
-   "kicker": "SWE · HARDWARE",
-   "published": "2021-05-06T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 763,
-     "cue": "What actually happens each clock tick, and why M1 vs i9 is a fair fight"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 763
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (rosetta.to archive)",
-    "url": "https://www.youtube.com/watch?v=vqs_0W-MSB0"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dx-two-loops"
-   }
-  },
-  {
-   "id": "y-fs-nan",
-   "type": "yt",
-   "yt": "O0gmXbN7lVE",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=O0gmXbN7lVE",
-   "headline": "JavaScript's weirdest outputs, in NaN seconds",
-   "kicker": "SWE · JAVASCRIPT",
-   "published": "2021-01-22T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 153,
-     "cue": "Guess the output before he does. You'll lose a few"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 153
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (rosetta.to archive)",
-    "url": "https://www.youtube.com/watch?v=O0gmXbN7lVE"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-10"
-   }
-  },
-  {
-   "id": "y-fs-tdd",
-   "type": "yt",
-   "yt": "Jv2uxzhPFl4",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=Jv2uxzhPFl4",
-   "headline": "Test-driven development, test first then code",
-   "kicker": "SWE · TESTING",
-   "published": "2021-06-04T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 774,
-     "cue": "Write the failing test, make it pass, clean up, repeat"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 774
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (rosetta.to archive)",
-    "url": "https://www.youtube.com/watch?v=Jv2uxzhPFl4"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dx-boundary-test"
-   }
-  },
-  {
-   "id": "y-3b1b-convolution",
-   "type": "yt",
-   "yt": "KuXjwB4LzSA",
+   "yt": "9hbQieQh7-o",
    "lang": "en",
    "kind": "mle",
    "topic": "MLE",
-   "publisher": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=KuXjwB4LzSA",
-   "headline": "But what is a convolution?",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=9hbQieQh7-o",
+   "headline": "Reinforcement learning meets neural networks",
+   "kicker": "MLE · RL",
+   "published": "2025-04-07T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 1440,
+     "cue": "How a reward nudges the weights when there's no right answer to copy"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 1440
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: StatQuest with Josh Starmer (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+    "url": "https://www.youtube.com/watch?v=9hbQieQh7-o"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-train-score"
+   }
+  },
+  {
+   "id": "y-sq-linprog",
+   "type": "yt",
+   "yt": "h5o1n1QMcmM",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=h5o1n1QMcmM",
+   "headline": "Linear programming and the simplex method, main ideas",
+   "kicker": "MLE · OPTIMIZATION",
+   "published": "2026-07-06T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 1442,
+     "cue": "Watch the best answer land on a corner of the feasible region"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 1442
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: StatQuest with Josh Starmer (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+    "url": "https://www.youtube.com/watch?v=h5o1n1QMcmM"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dx-rerank-latency"
+   }
+  },
+  {
+   "id": "y-sq-matrix-algebra",
+   "type": "yt",
+   "yt": "ZTt9gsGcdDo",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=ZTt9gsGcdDo",
+   "headline": "The matrix math you need for neural networks",
    "kicker": "MLE · MATH",
-   "published": "2022-11-18T00:00:00Z",
+   "published": "2023-12-11T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "3Blue1Brown"
+    "comp": "StatQuest"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "Sliding one list across another, from dice sums to image blurs"
+     "end": 1801,
+     "cue": "Why a whole layer is one matrix multiply"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "3Blue1Brown",
-    "timestamps": "whole-video"
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 1801
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (rosetta.to archive)",
-    "url": "https://www.youtube.com/watch?v=KuXjwB4LzSA"
+    "provider": "YouTube channel: StatQuest with Josh Starmer (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+    "url": "https://www.youtube.com/watch?v=ZTt9gsGcdDo"
    },
    "follow": {
     "type": "try",
-    "drill": "dv-window-max"
+    "drill": "dm-knn-cost"
    }
   },
   {
-   "id": "y-3b1b-diffusion",
+   "id": "y-sq-transformers",
    "type": "yt",
-   "yt": "iv-5mZ_9CPY",
+   "yt": "zxQyTK8quyY",
    "lang": "en",
    "kind": "mle",
    "topic": "MLE",
-   "publisher": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY",
-   "headline": "How AI image and video models actually work",
-   "kicker": "MLE · GENERATIVE",
-   "published": "2025-07-25T00:00:00Z",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=zxQyTK8quyY",
+   "headline": "Transformers, the idea under ChatGPT",
+   "kicker": "MLE · LLMS",
+   "published": "2023-07-24T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "3Blue1Brown"
+    "comp": "StatQuest"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "From noise to picture, and how text steers it there"
+     "end": 2175,
+     "cue": "Embeddings, positions, attention, step by step"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "3Blue1Brown",
-    "timestamps": "whole-video"
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 2175
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (rosetta.to archive)",
-    "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY"
+    "provider": "YouTube channel: StatQuest with Josh Starmer (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+    "url": "https://www.youtube.com/watch?v=zxQyTK8quyY"
    },
    "follow": {
     "type": "try",
-    "drill": "dm-cosine"
+    "drill": "dm-batching"
+   }
+  },
+  {
+   "id": "y-fs-js-saved",
+   "type": "yt",
+   "yt": "JfPWbttemYE",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=JfPWbttemYE",
+   "headline": "The forgotten developer who saved JavaScript",
+   "kicker": "SWE · HISTORY",
+   "published": "2026-05-29T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 388,
+     "cue": "A bit of JS history most devs never heard"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 388
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/topic/programming/2026)",
+    "url": "https://www.youtube.com/watch?v=JfPWbttemYE"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "d-18"
    }
   }
  ],

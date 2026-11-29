@@ -1,5 +1,235 @@
 [
  {
+  "id": "y-fs-js-saved",
+  "type": "yt",
+  "yt": "JfPWbttemYE",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=JfPWbttemYE",
+  "headline": "The forgotten developer who saved JavaScript",
+  "kicker": "SWE · HISTORY",
+  "published": "2026-05-29T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 388,
+    "cue": "A bit of JS history most devs never heard"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 388
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/topic/programming/2026)",
+   "url": "https://www.youtube.com/watch?v=JfPWbttemYE"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-18"
+  },
+  "addedAt": "2026-11-29T05:43:01Z"
+ },
+ {
+  "id": "y-sq-transformers",
+  "type": "yt",
+  "yt": "zxQyTK8quyY",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=zxQyTK8quyY",
+  "headline": "Transformers, the idea under ChatGPT",
+  "kicker": "MLE · LLMS",
+  "published": "2023-07-24T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 2175,
+    "cue": "Embeddings, positions, attention, step by step"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video",
+   "duration": 2175
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+   "url": "https://www.youtube.com/watch?v=zxQyTK8quyY"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-batching"
+  },
+  "addedAt": "2026-11-29T05:43:01Z"
+ },
+ {
+  "id": "y-sq-matrix-algebra",
+  "type": "yt",
+  "yt": "ZTt9gsGcdDo",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=ZTt9gsGcdDo",
+  "headline": "The matrix math you need for neural networks",
+  "kicker": "MLE · MATH",
+  "published": "2023-12-11T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 1801,
+    "cue": "Why a whole layer is one matrix multiply"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video",
+   "duration": 1801
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+   "url": "https://www.youtube.com/watch?v=ZTt9gsGcdDo"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-knn-cost"
+  },
+  "addedAt": "2026-11-29T05:43:01Z"
+ },
+ {
+  "id": "y-sq-linprog",
+  "type": "yt",
+  "yt": "h5o1n1QMcmM",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=h5o1n1QMcmM",
+  "headline": "Linear programming and the simplex method, main ideas",
+  "kicker": "MLE · OPTIMIZATION",
+  "published": "2026-07-06T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 1442,
+    "cue": "Watch the best answer land on a corner of the feasible region"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video",
+   "duration": 1442
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+   "url": "https://www.youtube.com/watch?v=h5o1n1QMcmM"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-rerank-latency"
+  },
+  "addedAt": "2026-11-29T05:43:01Z"
+ },
+ {
+  "id": "y-sq-rl-nn-concepts",
+  "type": "yt",
+  "yt": "9hbQieQh7-o",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=9hbQieQh7-o",
+  "headline": "Reinforcement learning meets neural networks",
+  "kicker": "MLE · RL",
+  "published": "2025-04-07T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 1440,
+    "cue": "How a reward nudges the weights when there's no right answer to copy"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video",
+   "duration": 1440
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+   "url": "https://www.youtube.com/watch?v=9hbQieQh7-o"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-train-score"
+  },
+  "addedAt": "2026-11-29T05:43:01Z"
+ },
+ {
   "id": "y-3b1b-diffusion",
   "type": "yt",
   "yt": "iv-5mZ_9CPY",
