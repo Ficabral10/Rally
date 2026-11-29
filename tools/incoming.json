@@ -1,23 +1,181 @@
-{"clips": [
- {"id": "y-fs-tech-2027", "yt": "sPGzM3ktJVE", "lang": "en", "kind": "tech", "topic": "TECH",
-  "publisher": "Fireship", "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
-  "headline": "The wild world of tech in 2027", "kicker": "TECH · TRENDS",
-  "published": "2026-11-27T00:00:00Z", "evergreen": false, "spoiler": false,
-  "match": {"comp": "Fireship"},
-  "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "Fireship's bets on where tech is headed next year"}],
-  "sources": [],
-  "verify": {"embeddable": "allowlisted", "author": "Fireship", "timestamps": "whole-video"},
-  "playback": {"provider": "YouTube", "method": "IFrame API"},
-  "discovery": {"provider": "YouTube channel: Fireship (listing via https://vidiq.com/youtube-stats/channel/@fireship/)", "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE"}},
- {"id": "y-fs-dev-roadmap", "yt": "pEfrdAtAmqk", "lang": "en", "kind": "swe", "topic": "SWE",
-  "publisher": "Fireship", "url": "https://www.youtube.com/watch?v=pEfrdAtAmqk",
-  "headline": "The god-tier developer roadmap", "kicker": "SWE · CAREER",
-  "published": "2022-08-24T00:00:00Z", "evergreen": true, "spoiler": false,
-  "match": {"comp": "Fireship"},
-  "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "A quick map of the languages and tools worth knowing"}],
-  "sources": [],
-  "verify": {"embeddable": "allowlisted", "author": "Fireship", "timestamps": "whole-video"},
-  "playback": {"provider": "YouTube", "method": "IFrame API"},
-  "discovery": {"provider": "YouTube channel: Fireship (listing via https://vidiq.com/youtube-stats/channel/@fireship/)", "url": "https://www.youtube.com/watch?v=pEfrdAtAmqk"},
-  "follow": {"type": "try", "drill": "d-26"}}
-], "stories": []}
+{
+ "clips": [
+  {
+   "id": "y-sq-linreg-essence",
+   "yt": "aFDOzpTeg0s",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=aFDOzpTeg0s",
+   "headline": "The essence of linear regression",
+   "kicker": "MLE · BASICS",
+   "published": "2026-05-18T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest with Josh Starmer"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 1921,
+     "cue": "Why fitting a line is really about shrinking the squared residuals"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 1921
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: StatQuest (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+    "url": "https://www.youtube.com/watch?v=aFDOzpTeg0s"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-baseline"
+   }
+  },
+  {
+   "id": "y-sq-rl-nn-math",
+   "yt": "DVGmsnxB2UQ",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=DVGmsnxB2UQ",
+   "headline": "Reinforcement learning with neural nets, the math",
+   "kicker": "MLE · RL",
+   "published": "2025-04-14T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest with Josh Starmer"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 1501,
+     "cue": "How the reward turns into an actual gradient on the weights"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 1501
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: StatQuest (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+    "url": "https://www.youtube.com/watch?v=DVGmsnxB2UQ"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-train-score"
+   }
+  },
+  {
+   "id": "y-sq-decoder-only",
+   "yt": "bQ5BoolX9Ag",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=bQ5BoolX9Ag",
+   "headline": "Decoder-only transformers, the ChatGPT kind",
+   "kicker": "MLE · LLMS",
+   "published": "2023-08-28T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest with Josh Starmer"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 2205,
+     "cue": "Masked attention lets it predict the next word without peeking"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 2205
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: StatQuest (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+    "url": "https://www.youtube.com/watch?v=bQ5BoolX9Ag"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-batching"
+   }
+  },
+  {
+   "id": "y-sq-transformer-pytorch",
+   "yt": "C9QSpl5nmrY",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=C9QSpl5nmrY",
+   "headline": "Code a ChatGPT-style transformer from scratch",
+   "kicker": "MLE · PYTORCH",
+   "published": "2024-07-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest with Josh Starmer"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 1871,
+     "cue": "Build attention, positions and the output layer in PyTorch, line by line"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 1871
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: StatQuest (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+    "url": "https://www.youtube.com/watch?v=C9QSpl5nmrY"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-cosine"
+   }
+  }
+ ],
+ "stories": []
+}

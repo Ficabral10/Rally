@@ -1,5 +1,189 @@
 [
  {
+  "id": "y-sq-transformer-pytorch",
+  "yt": "C9QSpl5nmrY",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=C9QSpl5nmrY",
+  "headline": "Code a ChatGPT-style transformer from scratch",
+  "kicker": "MLE · PYTORCH",
+  "published": "2024-07-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 1871,
+    "cue": "Build attention, positions and the output layer in PyTorch, line by line"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video",
+   "duration": 1871
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+   "url": "https://www.youtube.com/watch?v=C9QSpl5nmrY"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-cosine"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-29T13:47:12Z"
+ },
+ {
+  "id": "y-sq-decoder-only",
+  "yt": "bQ5BoolX9Ag",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=bQ5BoolX9Ag",
+  "headline": "Decoder-only transformers, the ChatGPT kind",
+  "kicker": "MLE · LLMS",
+  "published": "2023-08-28T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 2205,
+    "cue": "Masked attention lets it predict the next word without peeking"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video",
+   "duration": 2205
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+   "url": "https://www.youtube.com/watch?v=bQ5BoolX9Ag"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-batching"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-29T13:47:12Z"
+ },
+ {
+  "id": "y-sq-rl-nn-math",
+  "yt": "DVGmsnxB2UQ",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=DVGmsnxB2UQ",
+  "headline": "Reinforcement learning with neural nets, the math",
+  "kicker": "MLE · RL",
+  "published": "2025-04-14T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 1501,
+    "cue": "How the reward turns into an actual gradient on the weights"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video",
+   "duration": 1501
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+   "url": "https://www.youtube.com/watch?v=DVGmsnxB2UQ"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-train-score"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-29T13:47:12Z"
+ },
+ {
+  "id": "y-sq-linreg-essence",
+  "yt": "aFDOzpTeg0s",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=aFDOzpTeg0s",
+  "headline": "The essence of linear regression",
+  "kicker": "MLE · BASICS",
+  "published": "2026-05-18T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 1921,
+    "cue": "Why fitting a line is really about shrinking the squared residuals"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video",
+   "duration": 1921
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest (listing via https://vidiq.com/youtube-stats/channel/@statquest/videos/index.md)",
+   "url": "https://www.youtube.com/watch?v=aFDOzpTeg0s"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-baseline"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-29T13:47:12Z"
+ },
+ {
   "id": "y-fs-dev-roadmap",
   "yt": "pEfrdAtAmqk",
   "lang": "en",
