@@ -1,5 +1,91 @@
 [
  {
+  "id": "y-fs-dev-roadmap",
+  "yt": "pEfrdAtAmqk",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=pEfrdAtAmqk",
+  "headline": "The god-tier developer roadmap",
+  "kicker": "SWE · CAREER",
+  "published": "2022-08-24T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "A quick map of the languages and tools worth knowing"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://vidiq.com/youtube-stats/channel/@fireship/)",
+   "url": "https://www.youtube.com/watch?v=pEfrdAtAmqk"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-26"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-29T09:47:07Z"
+ },
+ {
+  "id": "y-fs-tech-2027",
+  "yt": "sPGzM3ktJVE",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
+  "headline": "The wild world of tech in 2027",
+  "kicker": "TECH · TRENDS",
+  "published": "2026-11-27T00:00:00Z",
+  "evergreen": false,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Fireship's bets on where tech is headed next year"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://vidiq.com/youtube-stats/channel/@fireship/)",
+   "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-29T09:47:07Z"
+ },
+ {
   "id": "y-fs-js-saved",
   "type": "yt",
   "yt": "JfPWbttemYE",
