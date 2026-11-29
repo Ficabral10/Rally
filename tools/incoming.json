@@ -1,17 +1,17 @@
 {
  "clips": [
   {
-   "id": "y-fs-surrealdb",
+   "id": "y-fs-cpu",
    "type": "yt",
-   "yt": "C7WFwgDRStM",
+   "yt": "vqs_0W-MSB0",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=C7WFwgDRStM",
-   "headline": "SurrealDB in 100 seconds",
-   "kicker": "SWE · DATABASES",
-   "published": "2022-09-15T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=vqs_0W-MSB0",
+   "headline": "How a CPU works, from transistors to Apple's M1",
+   "kicker": "SWE · HARDWARE",
+   "published": "2021-05-06T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -21,15 +21,16 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 167,
-     "cue": "One database that wants to be SQL, document and graph at once"
+     "end": 763,
+     "cue": "What actually happens each clock tick, and why M1 vs i9 is a fair fight"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
-    "timestamps": "whole-video"
+    "timestamps": "whole-video",
+    "duration": 763
    },
    "playback": {
     "provider": "YouTube",
@@ -37,25 +38,115 @@
    },
    "discovery": {
     "provider": "Web search (rosetta.to archive)",
-    "url": "https://www.youtube.com/watch?v=C7WFwgDRStM"
+    "url": "https://www.youtube.com/watch?v=vqs_0W-MSB0"
    },
    "follow": {
     "type": "try",
-    "drill": "ds-null"
+    "drill": "dx-two-loops"
    }
   },
   {
-   "id": "y-3b1b-llm-facts",
+   "id": "y-fs-nan",
    "type": "yt",
-   "yt": "9-Jl0dxWQs8",
+   "yt": "O0gmXbN7lVE",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=O0gmXbN7lVE",
+   "headline": "JavaScript's weirdest outputs, in NaN seconds",
+   "kicker": "SWE · JAVASCRIPT",
+   "published": "2021-01-22T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 153,
+     "cue": "Guess the output before he does. You'll lose a few"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 153
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search (rosetta.to archive)",
+    "url": "https://www.youtube.com/watch?v=O0gmXbN7lVE"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "d-10"
+   }
+  },
+  {
+   "id": "y-fs-tdd",
+   "type": "yt",
+   "yt": "Jv2uxzhPFl4",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=Jv2uxzhPFl4",
+   "headline": "Test-driven development, test first then code",
+   "kicker": "SWE · TESTING",
+   "published": "2021-06-04T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 774,
+     "cue": "Write the failing test, make it pass, clean up, repeat"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 774
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search (rosetta.to archive)",
+    "url": "https://www.youtube.com/watch?v=Jv2uxzhPFl4"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dx-boundary-test"
+   }
+  },
+  {
+   "id": "y-3b1b-convolution",
+   "type": "yt",
+   "yt": "KuXjwB4LzSA",
    "lang": "en",
    "kind": "mle",
    "topic": "MLE",
    "publisher": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8",
-   "headline": "How might LLMs store facts? The MLP block, up close",
-   "kicker": "MLE · DEEP LEARNING",
-   "published": "2024-08-31T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=KuXjwB4LzSA",
+   "headline": "But what is a convolution?",
+   "kicker": "MLE · MATH",
+   "published": "2022-11-18T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -66,7 +157,7 @@
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch how a few matrix steps can encode Michael Jordan plays basketball"
+     "cue": "Sliding one list across another, from dice sums to image blurs"
     }
    ],
    "sources": [],
@@ -81,7 +172,51 @@
    },
    "discovery": {
     "provider": "Web search (rosetta.to archive)",
-    "url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8"
+    "url": "https://www.youtube.com/watch?v=KuXjwB4LzSA"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dv-window-max"
+   }
+  },
+  {
+   "id": "y-3b1b-diffusion",
+   "type": "yt",
+   "yt": "iv-5mZ_9CPY",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY",
+   "headline": "How AI image and video models actually work",
+   "kicker": "MLE · GENERATIVE",
+   "published": "2025-07-25T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "3Blue1Brown"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "From noise to picture, and how text steers it there"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "3Blue1Brown",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search (rosetta.to archive)",
+    "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY"
    },
    "follow": {
     "type": "try",
