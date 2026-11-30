@@ -1,5 +1,96 @@
 [
  {
+  "id": "y-cftv-poo",
+  "yt": "QY0Kdg83orY",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=QY0Kdg83orY",
+  "headline": "Orientação a objetos sem enrolação",
+  "kicker": "SWE · PARADIGMAS",
+  "published": "2018-09-17T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Classes, objetos e os pilares que todo mundo cobra na entrevista"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (watch page metadata read this run)",
+   "url": "https://www.youtube.com/watch?v=QY0Kdg83orY"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-alias-grid"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-30T13:43:45Z"
+ },
+ {
+  "id": "y-fs-erlang",
+  "yt": "M7uo5jmFDUw",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=M7uo5jmFDUw",
+  "headline": "Erlang in 100 seconds",
+  "kicker": "SWE · LANGUAGES",
+  "published": "2024-03-18T15:01:39Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 164,
+    "cue": "The language built so phone switches never go down"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 164,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (watch page metadata read this run)",
+   "url": "https://www.youtube.com/watch?v=M7uo5jmFDUw"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-10"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-30T13:43:45Z"
+ },
+ {
   "id": "y-3b1b-binomial",
   "yt": "8idr1WZ1A7Q",
   "lang": "en",
