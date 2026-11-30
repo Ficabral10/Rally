@@ -1,5 +1,230 @@
 [
  {
+  "id": "y-cftv-podman",
+  "yt": "epEuLq_IkMw",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=epEuLq_IkMw",
+  "headline": "Podman, o novo Docker?",
+  "kicker": "SWE · CONTAINERS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Containers sem daemon e sem root"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, title read this run)",
+   "url": "https://www.youtube.com/watch?v=epEuLq_IkMw"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-19"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-30T21:47:32Z"
+ },
+ {
+  "id": "y-cftv-solid",
+  "yt": "mkx0CdWiPRA",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=mkx0CdWiPRA",
+  "headline": "SOLID: o básico pra programar melhor",
+  "kicker": "SWE · BOAS PRÁTICAS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Cinco letras que aparecem em toda entrevista de backend"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, title read this run)",
+   "url": "https://www.youtube.com/watch?v=mkx0CdWiPRA"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-boundary-test"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-30T21:47:32Z"
+ },
+ {
+  "id": "y-fs-nim",
+  "yt": "WHyOHQ_GkNo",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=WHyOHQ_GkNo",
+  "headline": "Nim in 100 seconds",
+  "kicker": "SWE · LANGUAGES",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Reads like Python, compiles down to C"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (web search listing on youtube.com, title read this run)",
+   "url": "https://www.youtube.com/watch?v=WHyOHQ_GkNo"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-11"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-30T21:47:32Z"
+ },
+ {
+  "id": "y-fs-scala",
+  "yt": "I7-hxTbpscU",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=I7-hxTbpscU",
+  "headline": "Scala in 100 seconds",
+  "kicker": "SWE · LANGUAGES",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Functional and object-oriented on the JVM at the same time"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (web search listing on youtube.com, title read this run)",
+   "url": "https://www.youtube.com/watch?v=I7-hxTbpscU"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-10"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-30T21:47:32Z"
+ },
+ {
+  "id": "y-fs-lisp",
+  "yt": "INUHCQST7CU",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=INUHCQST7CU",
+  "headline": "Lisp in 100 seconds: code is just lists",
+  "kicker": "SWE · LANGUAGES",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Everything's a list, including the program itself"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (web search listing on youtube.com, title read this run)",
+   "url": "https://www.youtube.com/watch?v=INUHCQST7CU"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-30"
+  },
+  "type": "yt",
+  "addedAt": "2026-11-30T21:47:32Z"
+ },
+ {
   "id": "y-cftv-ddd",
   "yt": "GE6asEjTFv8",
   "lang": "pt",
