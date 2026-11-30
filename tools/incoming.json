@@ -1,18 +1,177 @@
-{"clips": [
- {"id": "y-fs-erlang", "yt": "M7uo5jmFDUw", "lang": "en", "kind": "swe", "topic": "SWE", "publisher": "Fireship",
-  "url": "https://www.youtube.com/watch?v=M7uo5jmFDUw", "headline": "Erlang in 100 seconds", "kicker": "SWE · LANGUAGES",
-  "published": "2024-03-18T15:01:39Z", "evergreen": true, "spoiler": false, "match": {"comp": "Fireship"},
-  "moments": [{"label": "Watch", "start": 0, "end": 164, "cue": "The language built so phone switches never go down"}],
-  "sources": [], "verify": {"embeddable": "allowlisted", "author": "Fireship", "duration": 164, "timestamps": "whole-video"},
-  "playback": {"provider": "YouTube", "method": "IFrame API"},
-  "discovery": {"provider": "YouTube channel: Fireship (watch page metadata read this run)", "url": "https://www.youtube.com/watch?v=M7uo5jmFDUw"},
-  "follow": {"type": "try", "drill": "d-10"}},
- {"id": "y-cftv-poo", "yt": "QY0Kdg83orY", "lang": "pt", "kind": "swe", "topic": "SWE", "publisher": "Código Fonte TV",
-  "url": "https://www.youtube.com/watch?v=QY0Kdg83orY", "headline": "Orientação a objetos sem enrolação", "kicker": "SWE · PARADIGMAS",
-  "published": "2018-09-17T00:00:00Z", "evergreen": true, "spoiler": false, "match": {"comp": "Dicionário do Programador"},
-  "moments": [{"label": "Assistir", "start": 0, "end": null, "cue": "Classes, objetos e os pilares que todo mundo cobra na entrevista"}],
-  "sources": [], "verify": {"embeddable": "allowlisted", "author": "Código Fonte TV", "timestamps": "whole-video"},
-  "playback": {"provider": "YouTube", "method": "IFrame API"},
-  "discovery": {"provider": "YouTube channel: Código Fonte TV (watch page metadata read this run)", "url": "https://www.youtube.com/watch?v=QY0Kdg83orY"},
-  "follow": {"type": "try", "drill": "dx-alias-grid"}}
-], "stories": []}
+{
+ "clips": [
+  {
+   "id": "y-sq-gradient-descent",
+   "yt": "sDv4f4s2SB8",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=sDv4f4s2SB8",
+   "headline": "Gradient descent, one step at a time",
+   "kicker": "MLE · OPTIMIZATION",
+   "published": "2019-02-05T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch how the step size shrinks as the slope flattens out"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: StatQuest with Josh Starmer (search listing; title credited to StatQuest with Josh Starmer on recapio)",
+    "url": "https://www.youtube.com/watch?v=sDv4f4s2SB8"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-train-score"
+   }
+  },
+  {
+   "id": "y-fs-timescaledb",
+   "yt": "69Tzh_0lHJ8",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=69Tzh_0lHJ8",
+   "headline": "TimescaleDB in 100 seconds: Postgres for time series",
+   "kicker": "SWE · DATABASES",
+   "published": "2024-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Hypertables are just Postgres tables chunked by time"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (search listing; rosetta.to lists it under fireship)",
+    "url": "https://www.youtube.com/watch?v=69Tzh_0lHJ8"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "ds-null"
+   }
+  },
+  {
+   "id": "y-cftv-gitflow",
+   "yt": "oweffeS8TRc",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=oweffeS8TRc",
+   "headline": "Git Flow: as branches que organizam o time",
+   "kicker": "SWE · FERRAMENTAS",
+   "published": "2020-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Dicionário do Programador"
+   },
+   "moments": [
+    {
+     "label": "Assistir",
+     "start": 0,
+     "end": null,
+     "cue": "Main, develop, feature, release e hotfix, cada uma no seu lugar"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Código Fonte TV",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Código Fonte TV (search listing, Dicionário do Programador series)",
+    "url": "https://www.youtube.com/watch?v=oweffeS8TRc"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dx-boundary-test"
+   }
+  },
+  {
+   "id": "y-cftv-ddd",
+   "yt": "GE6asEjTFv8",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=GE6asEjTFv8",
+   "headline": "DDD: o código falando a língua do negócio",
+   "kicker": "SWE · ARQUITETURA",
+   "published": "2020-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Dicionário do Programador"
+   },
+   "moments": [
+    {
+     "label": "Assistir",
+     "start": 0,
+     "end": null,
+     "cue": "Linguagem ubíqua e contextos delimitados sem enrolação"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Código Fonte TV",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Código Fonte TV (search listing, Dicionário do Programador series)",
+    "url": "https://www.youtube.com/watch?v=GE6asEjTFv8"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dx-alias-grid"
+   }
+  }
+ ],
+ "stories": []
+}
