@@ -1,5 +1,173 @@
 [
  {
+  "id": "y-fs-openclaw-support",
+  "yt": "FM5-R4VPArw",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=FM5-R4VPArw",
+  "headline": "An AI assistant that does family tech support",
+  "kicker": "TECH · AI AGENTS",
+  "published": "2026-04-23T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 315,
+    "cue": "Watch the Telegram bot and voice memo setup"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 315
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/i-finally-found-a-use-case-for-openclaw)",
+   "url": "https://www.youtube.com/watch?v=FM5-R4VPArw"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T21:47:35Z"
+ },
+ {
+  "id": "y-fs-claude-fable",
+  "yt": "1PBRhm5ZnjU",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=1PBRhm5ZnjU",
+  "headline": "Fireship's first look at Claude Fable",
+  "kicker": "TECH · AI",
+  "published": "2026-06-11T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 308,
+    "cue": "How Fable stacks up against Opus 4.8 and GPT 5.5"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 308
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/anthropic-begged-the-world-to-stop-ai-then-shipped-this)",
+   "url": "https://www.youtube.com/watch?v=1PBRhm5ZnjU"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T21:47:35Z"
+ },
+ {
+  "id": "y-fs-io-2026",
+  "yt": "9OQ5vaYbGV0",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=9OQ5vaYbGV0",
+  "headline": "Everything Google shipped at I/O 2026",
+  "kicker": "TECH · AI",
+  "published": "2026-05-22T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 343,
+    "cue": "Gemini Omni, Flash 3.5 and the TPU split in under six minutes"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 343
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/google-s-ai-endgame-is-here-everything-you-missed-at-i-o-2026)",
+   "url": "https://www.youtube.com/watch?v=9OQ5vaYbGV0"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T21:47:35Z"
+ },
+ {
+  "id": "y-fs-claude-design",
+  "yt": "jeA-KBv0b68",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=jeA-KBv0b68",
+  "headline": "Fireship puts Claude Design to the test",
+  "kicker": "TECH · AI TOOLS",
+  "published": "2026-04-21T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 312,
+    "cue": "See where it skips the uploaded design system"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 312
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/claude-just-got-another-superpower)",
+   "url": "https://www.youtube.com/watch?v=jeA-KBv0b68"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T21:47:35Z"
+ },
+ {
   "id": "y-fs-anthropic-bun",
   "yt": "5JMiNsV7P3Y",
   "lang": "en",

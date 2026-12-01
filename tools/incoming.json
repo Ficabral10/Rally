@@ -1,16 +1,16 @@
 {
  "clips": [
   {
-   "id": "y-fs-us-east-1",
-   "yt": "HqL0xhwDz9s",
+   "id": "y-fs-claude-design",
+   "yt": "jeA-KBv0b68",
    "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
+   "kind": "tech",
+   "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=HqL0xhwDz9s",
-   "headline": "Why one AWS region keeps taking the internet down",
-   "kicker": "SWE · INCIDENTS",
-   "published": "2025-10-21T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=jeA-KBv0b68",
+   "headline": "Fireship puts Claude Design to the test",
+   "kicker": "TECH · AI TOOLS",
+   "published": "2026-04-21T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -20,8 +20,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 266,
-     "cue": "Watch how much of the web leans on a single region"
+     "end": 312,
+     "cue": "See where it skips the uploaded design system"
     }
    ],
    "sources": [],
@@ -29,33 +29,28 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 266
+    "duration": 312
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
-    "url": "https://www.youtube.com/watch?v=HqL0xhwDz9s"
-   },
-   "type": "yt",
-   "follow": {
-    "type": "try",
-    "drill": "dx-boundary-test"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/claude-just-got-another-superpower)",
+    "url": "https://www.youtube.com/watch?v=jeA-KBv0b68"
    }
   },
   {
-   "id": "y-fs-github-issues",
-   "yt": "d53Zk28esmU",
+   "id": "y-fs-io-2026",
+   "yt": "9OQ5vaYbGV0",
    "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
+   "kind": "tech",
+   "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=d53Zk28esmU",
-   "headline": "What's going wrong at GitHub",
-   "kicker": "SWE · INCIDENTS",
-   "published": "2026-04-30T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=9OQ5vaYbGV0",
+   "headline": "Everything Google shipped at I/O 2026",
+   "kicker": "TECH · AI",
+   "published": "2026-05-22T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -65,8 +60,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 358,
-     "cue": "Count how many things you push through GitHub every day"
+     "end": 343,
+     "cue": "Gemini Omni, Flash 3.5 and the TPU split in under six minutes"
     }
    ],
    "sources": [],
@@ -74,33 +69,28 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 358
+    "duration": 343
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
-    "url": "https://www.youtube.com/watch?v=d53Zk28esmU"
-   },
-   "type": "yt",
-   "follow": {
-    "type": "try",
-    "drill": "d-25"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/google-s-ai-endgame-is-here-everything-you-missed-at-i-o-2026)",
+    "url": "https://www.youtube.com/watch?v=9OQ5vaYbGV0"
    }
   },
   {
-   "id": "y-fs-open-source-wrong",
-   "yt": "wzzh7Not8XE",
+   "id": "y-fs-claude-fable",
+   "yt": "1PBRhm5ZnjU",
    "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
+   "kind": "tech",
+   "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=wzzh7Not8XE",
-   "headline": "What can go wrong when you open-source your code",
-   "kicker": "SWE · OPEN SOURCE",
-   "published": "2026-02-26T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=1PBRhm5ZnjU",
+   "headline": "Fireship's first look at Claude Fable",
+   "kicker": "TECH · AI",
+   "published": "2026-06-11T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -110,8 +100,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 398,
-     "cue": "Think about what you'd check before making a repo public"
+     "end": 308,
+     "cue": "How Fable stacks up against Opus 4.8 and GPT 5.5"
     }
    ],
    "sources": [],
@@ -119,33 +109,28 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 398
+    "duration": 308
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
-    "url": "https://www.youtube.com/watch?v=wzzh7Not8XE"
-   },
-   "type": "yt",
-   "follow": {
-    "type": "try",
-    "drill": "d-24"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/anthropic-begged-the-world-to-stop-ai-then-shipped-this)",
+    "url": "https://www.youtube.com/watch?v=1PBRhm5ZnjU"
    }
   },
   {
-   "id": "y-fs-react-win-back",
-   "yt": "yl0YWA2K2B0",
+   "id": "y-fs-openclaw-support",
+   "yt": "FM5-R4VPArw",
    "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
+   "kind": "tech",
+   "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=yl0YWA2K2B0",
-   "headline": "React's pitch to win back developers",
-   "kicker": "SWE · WEB",
-   "published": "2025-10-17T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=FM5-R4VPArw",
+   "headline": "An AI assistant that does family tech support",
+   "kicker": "TECH · AI AGENTS",
+   "published": "2026-04-23T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -155,8 +140,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 251,
-     "cue": "Notice which complaints the React team is answering"
+     "end": 315,
+     "cue": "Watch the Telegram bot and voice memo setup"
     }
    ],
    "sources": [],
@@ -164,65 +149,15 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 251
+    "duration": 315
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
-    "url": "https://www.youtube.com/watch?v=yl0YWA2K2B0"
-   },
-   "type": "yt",
-   "follow": {
-    "type": "try",
-    "drill": "d-12"
-   }
-  },
-  {
-   "id": "y-fs-anthropic-bun",
-   "yt": "5JMiNsV7P3Y",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=5JMiNsV7P3Y",
-   "headline": "Anthropic bought Bun. Here's why that matters",
-   "kicker": "SWE · RUNTIMES",
-   "published": "2025-12-05T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 242,
-     "cue": "Ask why an AI lab wants its own JavaScript runtime"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 242
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
-    "url": "https://www.youtube.com/watch?v=5JMiNsV7P3Y"
-   },
-   "type": "yt",
-   "follow": {
-    "type": "try",
-    "drill": "d-13"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/i-finally-found-a-use-case-for-openclaw)",
+    "url": "https://www.youtube.com/watch?v=FM5-R4VPArw"
    }
   }
  ],
