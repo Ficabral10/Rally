@@ -1,16 +1,16 @@
 {
  "clips": [
   {
-   "id": "y-fs-cloudflare-outage",
-   "yt": "tF_4baiIUiQ",
+   "id": "y-fs-us-east-1",
+   "yt": "HqL0xhwDz9s",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=tF_4baiIUiQ",
-   "headline": "How one oversized config file took down Cloudflare",
+   "url": "https://www.youtube.com/watch?v=HqL0xhwDz9s",
+   "headline": "Why one AWS region keeps taking the internet down",
    "kicker": "SWE · INCIDENTS",
-   "published": "2025-11-19T00:00:00Z",
+   "published": "2025-10-21T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -20,8 +20,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 190,
-     "cue": "A bot-rules file grew past a limit nobody checked. Watch what broke next"
+     "end": 266,
+     "cue": "Watch how much of the web leans on a single region"
     }
    ],
    "sources": [],
@@ -29,7 +29,7 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 190
+    "duration": 266
    },
    "playback": {
     "provider": "YouTube",
@@ -37,142 +37,7 @@
    },
    "discovery": {
     "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
-    "url": "https://www.youtube.com/watch?v=tF_4baiIUiQ"
-   },
-   "type": "yt",
-   "follow": {
-    "type": "try",
-    "drill": "d-24"
-   }
-  },
-  {
-   "id": "y-fs-react2shell",
-   "yt": "QLK9G5zyU-Q",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=QLK9G5zyU-Q",
-   "headline": "The React Server Components bug that scored a 10.0",
-   "kicker": "SWE · SECURITY",
-   "published": "2025-12-09T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 236,
-     "cue": "Watch how an unauthenticated request turns into a shell on the server"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 236
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
-    "url": "https://www.youtube.com/watch?v=QLK9G5zyU-Q"
-   },
-   "type": "yt",
-   "follow": {
-    "type": "try",
-    "drill": "d-19"
-   }
-  },
-  {
-   "id": "y-fs-ripplejs",
-   "yt": "IIj9UWpvSFI",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=IIj9UWpvSFI",
-   "headline": "RippleJS, a new UI framework mixing React, Solid and Svelte",
-   "kicker": "SWE · FRAMEWORKS",
-   "published": "2025-11-06T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 228,
-     "cue": "See which ideas it borrows from each framework"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 228
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
-    "url": "https://www.youtube.com/watch?v=IIj9UWpvSFI"
-   },
-   "type": "yt",
-   "follow": {
-    "type": "try",
-    "drill": "d-18"
-   }
-  },
-  {
-   "id": "y-fs-linux-root-bug",
-   "yt": "lkifbWtxxlk",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=lkifbWtxxlk",
-   "headline": "A Linux kernel bug from 2017 that hands out root",
-   "kicker": "SWE · SECURITY",
-   "published": "2026-05-04T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 287,
-     "cue": "Watch how writing to a read-only file gets a normal user to root"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 287
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/2026)",
-    "url": "https://www.youtube.com/watch?v=lkifbWtxxlk"
+    "url": "https://www.youtube.com/watch?v=HqL0xhwDz9s"
    },
    "type": "yt",
    "follow": {
@@ -181,16 +46,16 @@
    }
   },
   {
-   "id": "y-fs-npm-tanstack-hijack",
-   "yt": "gwTQLZSIlsU",
+   "id": "y-fs-github-issues",
+   "yt": "d53Zk28esmU",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=gwTQLZSIlsU",
-   "headline": "How one forked PR poisoned 100+ npm packages",
-   "kicker": "SWE · SECURITY",
-   "published": "2026-05-14T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=d53Zk28esmU",
+   "headline": "What's going wrong at GitHub",
+   "kicker": "SWE · INCIDENTS",
+   "published": "2026-04-30T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -200,8 +65,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 376,
-     "cue": "Follow the chain: forked PR, shared CI cache, stolen publish token"
+     "end": 358,
+     "cue": "Count how many things you push through GitHub every day"
     }
    ],
    "sources": [],
@@ -209,17 +74,156 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 376
+    "duration": 358
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/2026)",
-    "url": "https://www.youtube.com/watch?v=gwTQLZSIlsU"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+    "url": "https://www.youtube.com/watch?v=d53Zk28esmU"
    },
-   "type": "yt"
+   "type": "yt",
+   "follow": {
+    "type": "try",
+    "drill": "d-25"
+   }
+  },
+  {
+   "id": "y-fs-open-source-wrong",
+   "yt": "wzzh7Not8XE",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=wzzh7Not8XE",
+   "headline": "What can go wrong when you open-source your code",
+   "kicker": "SWE · OPEN SOURCE",
+   "published": "2026-02-26T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 398,
+     "cue": "Think about what you'd check before making a repo public"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 398
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+    "url": "https://www.youtube.com/watch?v=wzzh7Not8XE"
+   },
+   "type": "yt",
+   "follow": {
+    "type": "try",
+    "drill": "d-24"
+   }
+  },
+  {
+   "id": "y-fs-react-win-back",
+   "yt": "yl0YWA2K2B0",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=yl0YWA2K2B0",
+   "headline": "React's pitch to win back developers",
+   "kicker": "SWE · WEB",
+   "published": "2025-10-17T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 251,
+     "cue": "Notice which complaints the React team is answering"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 251
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+    "url": "https://www.youtube.com/watch?v=yl0YWA2K2B0"
+   },
+   "type": "yt",
+   "follow": {
+    "type": "try",
+    "drill": "d-12"
+   }
+  },
+  {
+   "id": "y-fs-anthropic-bun",
+   "yt": "5JMiNsV7P3Y",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=5JMiNsV7P3Y",
+   "headline": "Anthropic bought Bun. Here's why that matters",
+   "kicker": "SWE · RUNTIMES",
+   "published": "2025-12-05T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 242,
+     "cue": "Ask why an AI lab wants its own JavaScript runtime"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 242
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+    "url": "https://www.youtube.com/watch?v=5JMiNsV7P3Y"
+   },
+   "type": "yt",
+   "follow": {
+    "type": "try",
+    "drill": "d-13"
+   }
   }
  ],
  "stories": []
