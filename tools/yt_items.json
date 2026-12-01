@@ -1,5 +1,189 @@
 [
  {
+  "id": "y-fs-nextjs",
+  "yt": "Sklc_fQBmcs",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=Sklc_fQBmcs",
+  "headline": "Next.js in 100 seconds",
+  "kicker": "SWE · FRAMEWORKS",
+  "published": "2021-01-05T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-23"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 78,
+    "cue": "Just the 100-second intro, up to the static generation chapter"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "chapters",
+   "duration": 712
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/next-js-in-100-seconds-plus-full-beginner-s-tutorial, chapter 'STATIC GENERATION' at 1:18)",
+   "url": "https://www.youtube.com/watch?v=Sklc_fQBmcs"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T05:49:40Z"
+ },
+ {
+  "id": "y-fs-js-haters",
+  "yt": "aXOChLn5ZdQ",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=aXOChLn5ZdQ",
+  "headline": "JavaScript for the haters",
+  "kicker": "SWE · LANGUAGES",
+  "published": "2022-11-24T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-17"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 169,
+    "cue": "Every JS gripe in under three minutes. Count how many are about type coercion"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 169
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/topic/programming/2022)",
+   "url": "https://www.youtube.com/watch?v=aXOChLn5ZdQ"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T05:49:40Z"
+ },
+ {
+  "id": "y-fs-rabbitmq",
+  "yt": "NQ3fZtyXji0",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=NQ3fZtyXji0",
+  "headline": "RabbitMQ in 100 seconds",
+  "kicker": "SWE · SYSTEMS",
+  "published": "2022-09-06T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-3"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 150,
+    "cue": "Producers, exchanges, queues, consumers. Note how routing keys pick the queue"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 150
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/topic/programming/2022)",
+   "url": "https://www.youtube.com/watch?v=NQ3fZtyXji0"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T05:49:40Z"
+ },
+ {
+  "id": "y-fs-arduino",
+  "yt": "1ENiVwk8idM",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=1ENiVwk8idM",
+  "headline": "Arduino in 100 seconds",
+  "kicker": "SWE · HARDWARE",
+  "published": "2022-12-12T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-27"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 142,
+    "cue": "A microcontroller running one loop forever. Watch setup() vs loop()"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 142
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/topic/programming/2022)",
+   "url": "https://www.youtube.com/watch?v=1ENiVwk8idM"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T05:49:40Z"
+ },
+ {
   "id": "y-cftv-linux",
   "yt": "eVD9siK8WzU",
   "lang": "pt",
