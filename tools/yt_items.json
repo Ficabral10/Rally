@@ -1,5 +1,231 @@
 [
  {
+  "id": "y-fs-npm-tanstack-hijack",
+  "yt": "gwTQLZSIlsU",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=gwTQLZSIlsU",
+  "headline": "How one forked PR poisoned 100+ npm packages",
+  "kicker": "SWE · SECURITY",
+  "published": "2026-05-14T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 376,
+    "cue": "Follow the chain: forked PR, shared CI cache, stolen publish token"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 376
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/2026)",
+   "url": "https://www.youtube.com/watch?v=gwTQLZSIlsU"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T13:46:39Z"
+ },
+ {
+  "id": "y-fs-linux-root-bug",
+  "yt": "lkifbWtxxlk",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=lkifbWtxxlk",
+  "headline": "A Linux kernel bug from 2017 that hands out root",
+  "kicker": "SWE · SECURITY",
+  "published": "2026-05-04T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 287,
+    "cue": "Watch how writing to a read-only file gets a normal user to root"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 287
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/2026)",
+   "url": "https://www.youtube.com/watch?v=lkifbWtxxlk"
+  },
+  "type": "yt",
+  "follow": {
+   "type": "try",
+   "drill": "dx-boundary-test"
+  },
+  "addedAt": "2026-12-01T13:46:39Z"
+ },
+ {
+  "id": "y-fs-ripplejs",
+  "yt": "IIj9UWpvSFI",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=IIj9UWpvSFI",
+  "headline": "RippleJS, a new UI framework mixing React, Solid and Svelte",
+  "kicker": "SWE · FRAMEWORKS",
+  "published": "2025-11-06T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 228,
+    "cue": "See which ideas it borrows from each framework"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 228
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+   "url": "https://www.youtube.com/watch?v=IIj9UWpvSFI"
+  },
+  "type": "yt",
+  "follow": {
+   "type": "try",
+   "drill": "d-18"
+  },
+  "addedAt": "2026-12-01T13:46:39Z"
+ },
+ {
+  "id": "y-fs-react2shell",
+  "yt": "QLK9G5zyU-Q",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=QLK9G5zyU-Q",
+  "headline": "The React Server Components bug that scored a 10.0",
+  "kicker": "SWE · SECURITY",
+  "published": "2025-12-09T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 236,
+    "cue": "Watch how an unauthenticated request turns into a shell on the server"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 236
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+   "url": "https://www.youtube.com/watch?v=QLK9G5zyU-Q"
+  },
+  "type": "yt",
+  "follow": {
+   "type": "try",
+   "drill": "d-19"
+  },
+  "addedAt": "2026-12-01T13:46:39Z"
+ },
+ {
+  "id": "y-fs-cloudflare-outage",
+  "yt": "tF_4baiIUiQ",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=tF_4baiIUiQ",
+  "headline": "How one oversized config file took down Cloudflare",
+  "kicker": "SWE · INCIDENTS",
+  "published": "2025-11-19T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 190,
+    "cue": "A bot-rules file grew past a limit nobody checked. Watch what broke next"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 190
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+   "url": "https://www.youtube.com/watch?v=tF_4baiIUiQ"
+  },
+  "type": "yt",
+  "follow": {
+   "type": "try",
+   "drill": "d-24"
+  },
+  "addedAt": "2026-12-01T13:46:39Z"
+ },
+ {
   "id": "y-fs-blazor",
   "yt": "QXxNlpjnulI",
   "lang": "en",

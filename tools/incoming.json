@@ -1,31 +1,27 @@
 {
  "clips": [
   {
-   "id": "y-fs-neo4j",
-   "yt": "T6L9EoBy8Zk",
+   "id": "y-fs-cloudflare-outage",
+   "yt": "tF_4baiIUiQ",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=T6L9EoBy8Zk",
-   "headline": "Neo4j in 100 seconds",
-   "kicker": "SWE · DATABASES",
-   "published": "2023-01-24T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=tF_4baiIUiQ",
+   "headline": "How one oversized config file took down Cloudflare",
+   "kicker": "SWE · INCIDENTS",
+   "published": "2025-11-19T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
     "comp": "Fireship"
    },
-   "follow": {
-    "type": "try",
-    "drill": "d-22"
-   },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": 156,
-     "cue": "Nodes and relationships instead of tables. Watch how a query walks the graph"
+     "end": 190,
+     "cue": "A bot-rules file grew past a limit nobody checked. Watch what broke next"
     }
    ],
    "sources": [],
@@ -33,44 +29,89 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 156
+    "duration": 190
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listed on rosetta.to/u/fireship/page/6)",
-    "url": "https://www.youtube.com/watch?v=T6L9EoBy8Zk"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+    "url": "https://www.youtube.com/watch?v=tF_4baiIUiQ"
    },
-   "type": "yt"
+   "type": "yt",
+   "follow": {
+    "type": "try",
+    "drill": "d-24"
+   }
   },
   {
-   "id": "y-fs-ansible",
-   "yt": "xRMPKQweySE",
+   "id": "y-fs-react2shell",
+   "yt": "QLK9G5zyU-Q",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=xRMPKQweySE",
-   "headline": "Ansible in 100 seconds",
-   "kicker": "SWE · DEVOPS",
-   "published": "2023-03-28T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=QLK9G5zyU-Q",
+   "headline": "The React Server Components bug that scored a 10.0",
+   "kicker": "SWE · SECURITY",
+   "published": "2025-12-09T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
     "comp": "Fireship"
    },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 236,
+     "cue": "Watch how an unauthenticated request turns into a shell on the server"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 236
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+    "url": "https://www.youtube.com/watch?v=QLK9G5zyU-Q"
+   },
+   "type": "yt",
    "follow": {
     "type": "try",
     "drill": "d-19"
+   }
+  },
+  {
+   "id": "y-fs-ripplejs",
+   "yt": "IIj9UWpvSFI",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=IIj9UWpvSFI",
+   "headline": "RippleJS, a new UI framework mixing React, Solid and Svelte",
+   "kicker": "SWE · FRAMEWORKS",
+   "published": "2025-11-06T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": 153,
-     "cue": "Playbooks describe the state you want, not the steps. Note why reruns are safe"
+     "end": 228,
+     "cue": "See which ideas it borrows from each framework"
     }
    ],
    "sources": [],
@@ -78,134 +119,44 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 153
+    "duration": 228
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listed on rosetta.to/u/fireship/page/6)",
-    "url": "https://www.youtube.com/watch?v=xRMPKQweySE"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship)",
+    "url": "https://www.youtube.com/watch?v=IIj9UWpvSFI"
    },
-   "type": "yt"
-  },
-  {
-   "id": "y-fs-ffmpeg",
-   "yt": "26Mayv5JPz0",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=26Mayv5JPz0",
-   "headline": "FFmpeg in 100 seconds",
-   "kicker": "SWE · TOOLS",
-   "published": "2023-03-09T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-28"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 140,
-     "cue": "The tool hiding under most video apps. Watch inputs, filters and outputs chain together"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 140
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listed on rosetta.to/u/fireship/page/6)",
-    "url": "https://www.youtube.com/watch?v=26Mayv5JPz0"
-   },
-   "type": "yt"
-  },
-  {
-   "id": "y-fs-unreal",
-   "yt": "DXDe-2BC4cE",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=DXDe-2BC4cE",
-   "headline": "Unreal in 100 seconds",
-   "kicker": "SWE · GAMES",
-   "published": "2023-01-30T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-2"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 172,
-     "cue": "C++ plus visual Blueprints. See how a game loop ticks every actor"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 172
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listed on rosetta.to/u/fireship/page/6)",
-    "url": "https://www.youtube.com/watch?v=DXDe-2BC4cE"
-   },
-   "type": "yt"
-  },
-  {
-   "id": "y-fs-blazor",
-   "yt": "QXxNlpjnulI",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=QXxNlpjnulI",
-   "headline": "Blazor in 100 seconds",
-   "kicker": "SWE · WEB",
-   "published": "2022-09-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
+   "type": "yt",
    "follow": {
     "type": "try",
     "drill": "d-18"
+   }
+  },
+  {
+   "id": "y-fs-linux-root-bug",
+   "yt": "lkifbWtxxlk",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=lkifbWtxxlk",
+   "headline": "A Linux kernel bug from 2017 that hands out root",
+   "kicker": "SWE · SECURITY",
+   "published": "2026-05-04T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": 152,
-     "cue": "C# in the browser through WebAssembly. Watch where the code actually runs"
+     "end": 287,
+     "cue": "Watch how writing to a read-only file gets a normal user to root"
     }
    ],
    "sources": [],
@@ -213,15 +164,60 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 152
+    "duration": 287
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listed on rosetta.to/u/fireship/page/6)",
-    "url": "https://www.youtube.com/watch?v=QXxNlpjnulI"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/2026)",
+    "url": "https://www.youtube.com/watch?v=lkifbWtxxlk"
+   },
+   "type": "yt",
+   "follow": {
+    "type": "try",
+    "drill": "dx-boundary-test"
+   }
+  },
+  {
+   "id": "y-fs-npm-tanstack-hijack",
+   "yt": "gwTQLZSIlsU",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=gwTQLZSIlsU",
+   "headline": "How one forked PR poisoned 100+ npm packages",
+   "kicker": "SWE · SECURITY",
+   "published": "2026-05-14T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 376,
+     "cue": "Follow the chain: forked PR, shared CI cache, stolen publish token"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 376
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/2026)",
+    "url": "https://www.youtube.com/watch?v=gwTQLZSIlsU"
    },
    "type": "yt"
   }
