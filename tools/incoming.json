@@ -1,156 +1,166 @@
 {
  "clips": [
   {
-   "id": "y-fs-lisp",
-   "yt": "INUHCQST7CU",
+   "id": "y-fs-laravel",
+   "yt": "rIfdg_Ot-LI",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=INUHCQST7CU",
-   "headline": "Lisp in 100 seconds: code is just lists",
-   "kicker": "SWE · LANGUAGES",
-   "published": "2024-01-01T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=rIfdg_Ot-LI",
+   "headline": "Laravel in 100 seconds",
+   "kicker": "SWE · FRAMEWORKS",
+   "published": "2022-09-23T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
     "comp": "Fireship"
    },
+   "follow": {
+    "type": "try",
+    "drill": "ds-having"
+   },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "Everything's a list, including the program itself"
+     "end": 141,
+     "cue": "MVC, Eloquent ORM and Blade views, then the batteries PHP folks actually use"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
-    "timestamps": "whole-video"
+    "timestamps": "whole-video",
+    "duration": 141
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (web search listing on youtube.com, title read this run)",
-    "url": "https://www.youtube.com/watch?v=INUHCQST7CU"
+    "provider": "YouTube channel: Fireship (youtube.com search listing + rosetta.to/u/fireship/laravel-in-100-seconds)",
+    "url": "https://www.youtube.com/watch?v=rIfdg_Ot-LI"
    },
-   "follow": {
-    "type": "try",
-    "drill": "d-30"
-   }
+   "type": "yt"
   },
   {
-   "id": "y-fs-scala",
-   "yt": "I7-hxTbpscU",
+   "id": "y-fs-godot",
+   "yt": "QKgTZWbwD1U",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=I7-hxTbpscU",
-   "headline": "Scala in 100 seconds",
-   "kicker": "SWE · LANGUAGES",
-   "published": "2024-01-01T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=QKgTZWbwD1U",
+   "headline": "Godot in 100 seconds",
+   "kicker": "SWE · GAME DEV",
+   "published": "2022-10-24T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
     "comp": "Fireship"
    },
+   "follow": {
+    "type": "try",
+    "drill": "d-2"
+   },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "Functional and object-oriented on the JVM at the same time"
+     "end": 160,
+     "cue": "Scenes are trees of nodes. Watch how a script hangs off each one"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
-    "timestamps": "whole-video"
+    "timestamps": "whole-video",
+    "duration": 160
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (web search listing on youtube.com, title read this run)",
-    "url": "https://www.youtube.com/watch?v=I7-hxTbpscU"
+    "provider": "YouTube channel: Fireship (youtube.com search listing + rosetta.to/u/fireship/topic/gaming/2022)",
+    "url": "https://www.youtube.com/watch?v=QKgTZWbwD1U"
    },
-   "follow": {
-    "type": "try",
-    "drill": "d-10"
-   }
+   "type": "yt"
   },
   {
-   "id": "y-fs-nim",
-   "yt": "WHyOHQ_GkNo",
+   "id": "y-fs-rails",
+   "yt": "2DvrRadXwWY",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=WHyOHQ_GkNo",
-   "headline": "Nim in 100 seconds",
-   "kicker": "SWE · LANGUAGES",
-   "published": "2024-01-01T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=2DvrRadXwWY",
+   "headline": "Ruby on Rails in 100 seconds",
+   "kicker": "SWE · FRAMEWORKS",
+   "published": "2024-06-12T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
     "comp": "Fireship"
    },
+   "follow": {
+    "type": "try",
+    "drill": "ds-null"
+   },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "Reads like Python, compiles down to C"
+     "end": 213,
+     "cue": "Active Record turns tables into objects, and scaffolding builds a CRUD app in one command"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
-    "timestamps": "whole-video"
+    "timestamps": "whole-video",
+    "duration": 213
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (web search listing on youtube.com, title read this run)",
-    "url": "https://www.youtube.com/watch?v=WHyOHQ_GkNo"
+    "provider": "YouTube channel: Fireship (youtube.com search listing + rosetta.to/u/fireship/topic/web-development)",
+    "url": "https://www.youtube.com/watch?v=2DvrRadXwWY"
    },
-   "follow": {
-    "type": "try",
-    "drill": "d-11"
-   }
+   "type": "yt"
   },
   {
-   "id": "y-cftv-solid",
-   "yt": "mkx0CdWiPRA",
+   "id": "y-cftv-serverless",
+   "yt": "FaybjGx3uQI",
    "lang": "pt",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=mkx0CdWiPRA",
-   "headline": "SOLID: o básico pra programar melhor",
-   "kicker": "SWE · BOAS PRÁTICAS",
+   "url": "https://www.youtube.com/watch?v=FaybjGx3uQI",
+   "headline": "Serverless, o que é de verdade",
+   "kicker": "SWE · CLOUD",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
     "comp": "Dicionário do Programador"
    },
+   "follow": {
+    "type": "try",
+    "drill": "d-26"
+   },
    "moments": [
     {
      "label": "Assistir",
      "start": 0,
      "end": null,
-     "cue": "Cinco letras que aparecem em toda entrevista de backend"
+     "cue": "Tem servidor sim, só não é você que cuida dele"
     }
    ],
    "sources": [],
@@ -165,35 +175,36 @@
    },
    "discovery": {
     "provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, title read this run)",
-    "url": "https://www.youtube.com/watch?v=mkx0CdWiPRA"
+    "url": "https://www.youtube.com/watch?v=FaybjGx3uQI"
    },
-   "follow": {
-    "type": "try",
-    "drill": "dx-boundary-test"
-   }
+   "type": "yt"
   },
   {
-   "id": "y-cftv-podman",
-   "yt": "epEuLq_IkMw",
+   "id": "y-cftv-webhooks",
+   "yt": "2JHKIrComW0",
    "lang": "pt",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=epEuLq_IkMw",
-   "headline": "Podman, o novo Docker?",
-   "kicker": "SWE · CONTAINERS",
+   "url": "https://www.youtube.com/watch?v=2JHKIrComW0",
+   "headline": "Webhooks: o app te avisa em vez de você perguntar",
+   "kicker": "SWE · APIS",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
     "comp": "Dicionário do Programador"
    },
+   "follow": {
+    "type": "try",
+    "drill": "d-3"
+   },
    "moments": [
     {
      "label": "Assistir",
      "start": 0,
      "end": null,
-     "cue": "Containers sem daemon e sem root"
+     "cue": "A diferença entre ficar perguntando e receber o aviso pronto"
     }
    ],
    "sources": [],
@@ -208,12 +219,53 @@
    },
    "discovery": {
     "provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, title read this run)",
-    "url": "https://www.youtube.com/watch?v=epEuLq_IkMw"
+    "url": "https://www.youtube.com/watch?v=2JHKIrComW0"
+   },
+   "type": "yt"
+  },
+  {
+   "id": "y-cftv-linux",
+   "yt": "eVD9siK8WzU",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=eVD9siK8WzU",
+   "headline": "Linux, explicado sem enrolação",
+   "kicker": "SWE · SISTEMAS",
+   "published": "2024-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Dicionário do Programador"
    },
    "follow": {
     "type": "try",
-    "drill": "d-19"
-   }
+    "drill": "d-27"
+   },
+   "moments": [
+    {
+     "label": "Assistir",
+     "start": 0,
+     "end": null,
+     "cue": "Kernel, distribuições e por que quase todo servidor roda isso"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Código Fonte TV",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, title read this run)",
+    "url": "https://www.youtube.com/watch?v=eVD9siK8WzU"
+   },
+   "type": "yt"
   }
  ],
  "stories": []

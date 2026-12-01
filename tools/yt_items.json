@@ -1,5 +1,278 @@
 [
  {
+  "id": "y-cftv-linux",
+  "yt": "eVD9siK8WzU",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=eVD9siK8WzU",
+  "headline": "Linux, explicado sem enrolação",
+  "kicker": "SWE · SISTEMAS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-27"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Kernel, distribuições e por que quase todo servidor roda isso"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, title read this run)",
+   "url": "https://www.youtube.com/watch?v=eVD9siK8WzU"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T01:42:54Z"
+ },
+ {
+  "id": "y-cftv-webhooks",
+  "yt": "2JHKIrComW0",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=2JHKIrComW0",
+  "headline": "Webhooks: o app te avisa em vez de você perguntar",
+  "kicker": "SWE · APIS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-3"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "A diferença entre ficar perguntando e receber o aviso pronto"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, title read this run)",
+   "url": "https://www.youtube.com/watch?v=2JHKIrComW0"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T01:42:54Z"
+ },
+ {
+  "id": "y-cftv-serverless",
+  "yt": "FaybjGx3uQI",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=FaybjGx3uQI",
+  "headline": "Serverless, o que é de verdade",
+  "kicker": "SWE · CLOUD",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-26"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Tem servidor sim, só não é você que cuida dele"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, title read this run)",
+   "url": "https://www.youtube.com/watch?v=FaybjGx3uQI"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T01:42:54Z"
+ },
+ {
+  "id": "y-fs-rails",
+  "yt": "2DvrRadXwWY",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=2DvrRadXwWY",
+  "headline": "Ruby on Rails in 100 seconds",
+  "kicker": "SWE · FRAMEWORKS",
+  "published": "2024-06-12T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "ds-null"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 213,
+    "cue": "Active Record turns tables into objects, and scaffolding builds a CRUD app in one command"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 213
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (youtube.com search listing + rosetta.to/u/fireship/topic/web-development)",
+   "url": "https://www.youtube.com/watch?v=2DvrRadXwWY"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T01:42:54Z"
+ },
+ {
+  "id": "y-fs-godot",
+  "yt": "QKgTZWbwD1U",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=QKgTZWbwD1U",
+  "headline": "Godot in 100 seconds",
+  "kicker": "SWE · GAME DEV",
+  "published": "2022-10-24T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-2"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 160,
+    "cue": "Scenes are trees of nodes. Watch how a script hangs off each one"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 160
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (youtube.com search listing + rosetta.to/u/fireship/topic/gaming/2022)",
+   "url": "https://www.youtube.com/watch?v=QKgTZWbwD1U"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T01:42:54Z"
+ },
+ {
+  "id": "y-fs-laravel",
+  "yt": "rIfdg_Ot-LI",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=rIfdg_Ot-LI",
+  "headline": "Laravel in 100 seconds",
+  "kicker": "SWE · FRAMEWORKS",
+  "published": "2022-09-23T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "ds-having"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 141,
+    "cue": "MVC, Eloquent ORM and Blade views, then the batteries PHP folks actually use"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 141
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (youtube.com search listing + rosetta.to/u/fireship/laravel-in-100-seconds)",
+   "url": "https://www.youtube.com/watch?v=rIfdg_Ot-LI"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-01T01:42:54Z"
+ },
+ {
   "id": "y-cftv-podman",
   "yt": "epEuLq_IkMw",
   "lang": "pt",

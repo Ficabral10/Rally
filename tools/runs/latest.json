@@ -1,18 +1,19 @@
 {
- "at": "2026-11-30T21:47:32Z",
- "found": 5,
+ "at": "2026-12-01T01:42:54Z",
+ "found": 6,
  "clipsAdded": [
-  "y-fs-lisp",
-  "y-fs-scala",
-  "y-fs-nim",
-  "y-cftv-solid",
-  "y-cftv-podman"
+  "y-fs-laravel",
+  "y-fs-godot",
+  "y-fs-rails",
+  "y-cftv-serverless",
+  "y-cftv-webhooks",
+  "y-cftv-linux"
  ],
  "storiesAdded": [],
  "dropped": [],
  "expired": 0,
- "inventory": 273,
- "inline": 273,
- "portuguese": 36,
- "build": "run-1130-2147-273"
+ "inventory": 279,
+ "inline": 279,
+ "portuguese": 39,
+ "build": "run-1201-0142-279"
 }
