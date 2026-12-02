@@ -1,204 +1,62 @@
-{
- "clips": [
-  {
-   "id": "y-fs-security-worst-week",
-   "yt": "k2ruCf_z75I",
-   "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=k2ruCf_z75I",
-   "headline": "The worst week in cybersecurity, so far",
-   "kicker": "TECH · SECURITY",
-   "published": "2026-11-03T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "A Cursor backdoor, a drained Polymarket and an unreleased Claude getting root"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (watch page read this run)",
-    "url": "https://www.youtube.com/watch?v=k2ruCf_z75I"
-   }
-  },
-  {
-   "id": "y-fs-last-programmers",
-   "yt": "zv6B6PQOuHE",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=zv6B6PQOuHE",
-   "headline": "The last real programmers are dying out",
-   "kicker": "SWE · CULTURE",
-   "published": "2026-10-22T15:09:31Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 355,
-     "cue": "Seven programmer stereotypes, and which one you are"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 355
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (watch page read this run)",
-    "url": "https://www.youtube.com/watch?v=zv6B6PQOuHE"
-   }
-  },
-  {
-   "id": "y-fs-anthropic-panic",
-   "yt": "0pgCBV8CTZY",
-   "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=0pgCBV8CTZY",
-   "headline": "Is Anthropic's AI pause pitch self-serving?",
-   "kicker": "TECH · AI",
-   "published": "2026-06-09T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 303,
-     "cue": "Watch for the layoff trap paper from Boston University"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 303
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/anthropic-is-starting-to-panic)",
-    "url": "https://www.youtube.com/watch?v=0pgCBV8CTZY"
-   }
-  },
-  {
-   "id": "y-fs-weird-oss",
-   "yt": "qPuzWFvRajk",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=qPuzWFvRajk",
-   "headline": "10 weird open-source projects worth a look",
-   "kicker": "SWE · TOOLS",
-   "published": "2026-05-26T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 422,
-     "cue": "A 3D terminal, a phone over Tor and CUDA in Rust"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 422
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/10-weird-oss-projects-you-need-right-now)",
-    "url": "https://www.youtube.com/watch?v=qPuzWFvRajk"
-   }
-  },
-  {
-   "id": "y-fs-musk-altman-trial",
-   "yt": "3tbB2dffx0s",
-   "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=3tbB2dffx0s",
-   "headline": "Musk v. Altman, explained in under seven minutes",
-   "kicker": "TECH · AI",
-   "published": "2026-05-15T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 405,
-     "cue": "From OpenAI's nonprofit start to Altman's brief firing"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 405
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/i-can-t-believe-this-trial-is-real)",
-    "url": "https://www.youtube.com/watch?v=3tbB2dffx0s"
-   }
-  }
- ],
- "stories": []
-}
+{"clips": [
+ {"id": "y-mls-cin-nsh-g2", "yt": "dADBxb6TZKg", "lang": "en", "kind": "sports", "topic": "Sports", "publisher": "Major League Soccer",
+  "url": "https://www.youtube.com/watch?v=dADBxb6TZKg",
+  "headline": "Gidi's 88th-minute winner sends FC Cincinnati past Shield winners Nashville",
+  "headlineSafe": "FC Cincinnati vs. Nashville SC, Round One Game 2 highlights",
+  "kicker": "MLS · CUP PLAYOFFS", "published": "2026-11-28T00:00:00Z", "spoiler": true,
+  "match": {"home": "FC Cincinnati", "away": "Nashville SC", "comp": "MLS Cup Playoffs", "date": "Nov 28, 2026", "venue": "TQL Stadium"},
+  "moments": [{"label": "Gidi · late winner", "minute": "88'", "start": 0, "end": null,
+    "cue": "Wait for Evander's ball into the box, then Gidi hammering it home from the edge of the six. 1-0, and a 2-0 series sweep of the No. 1 seed"}],
+  "sources": [{"name": "MLSsoccer.com", "url": "https://www.mlssoccer.com/playoffs/2026/news/fc-cincinnati-complete-stunning-sweep-of-shield-winners-nashville-sc"}],
+  "verify": {"embeddable": "allowlisted", "author": "Major League Soccer", "timestamps": "whole-video"},
+  "playback": {"provider": "YouTube", "method": "IFrame API"},
+  "discovery": {"provider": "Web search (youtube.com listing) + watch page metadata", "url": "https://www.youtube.com/watch?v=dADBxb6TZKg"}},
+ {"id": "y-fs-adobe-rust", "yt": "wajoP_5Cpw8", "lang": "en", "kind": "tech", "topic": "TECH", "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=wajoP_5Cpw8",
+  "headline": "Someone rewrote seven Adobe apps in Rust and open-sourced them",
+  "kicker": "TECH · OPEN SOURCE", "published": "2026-10-12T00:00:00Z", "evergreen": true, "spoiler": false,
+  "match": {"comp": "Fireship"},
+  "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "Every app on Earth is now open source, whether it likes it or not"}],
+  "sources": [], "verify": {"embeddable": "allowlisted", "author": "Fireship", "timestamps": "whole-video"},
+  "playback": {"provider": "YouTube", "method": "IFrame API"},
+  "discovery": {"provider": "YouTube channel: Fireship (watch page read this run)", "url": "https://www.youtube.com/watch?v=wajoP_5Cpw8"}},
+ {"id": "y-fs-flux", "yt": "QYVucud3ptc", "lang": "en", "kind": "tech", "topic": "TECH", "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=QYVucud3ptc",
+  "headline": "Flux.1: run an open image model locally and train your own LoRA",
+  "kicker": "TECH · AI", "published": "2024-08-19T00:00:00Z", "evergreen": true, "spoiler": false,
+  "match": {"comp": "Fireship"},
+  "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "Watch how a LoRA teaches the model one new face without retraining the whole thing"}],
+  "sources": [], "verify": {"embeddable": "allowlisted", "author": "Fireship", "timestamps": "whole-video"},
+  "playback": {"provider": "YouTube", "method": "IFrame API"},
+  "discovery": {"provider": "YouTube channel: Fireship (watch page read this run)", "url": "https://www.youtube.com/watch?v=QYVucud3ptc"}},
+ {"id": "y-3b1b-cross-entropy", "yt": "GlYgs6v2YfU", "lang": "en", "kind": "mle", "topic": "MLE", "publisher": "3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=GlYgs6v2YfU",
+  "headline": "Cross-entropy, the loss every LLM trains on, explained as compression",
+  "kicker": "MLE · LOSS FUNCTIONS", "published": "2026-07-16T11:56:04Z", "evergreen": true, "spoiler": false,
+  "match": {"comp": "3Blue1Brown"},
+  "moments": [{"label": "Defining cross-entropy", "start": 320, "end": 506, "cue": "Watch the bits-per-symbol idea turn into the formula you minimize in pretraining"}],
+  "sources": [], "verify": {"embeddable": "allowlisted", "author": "3Blue1Brown", "duration": 2031, "timestamps": "chapters"},
+  "playback": {"provider": "YouTube", "method": "IFrame API"},
+  "discovery": {"provider": "YouTube channel: 3Blue1Brown (watch page read this run; chapters 5:20 and 8:26)", "url": "https://www.youtube.com/watch?v=GlYgs6v2YfU"},
+  "follow": {"type": "try", "drill": "dm-calibration"}},
+ {"id": "y-3b1b-arith-codes", "yt": "qbsb9DpdZ6s", "lang": "en", "kind": "mle", "topic": "MLE", "publisher": "3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
+  "headline": "Arithmetic codes: how a language model becomes a compressor",
+  "kicker": "MLE · COMPRESSION", "published": "2026-11-17T00:00:00Z", "evergreen": true, "spoiler": false,
+  "match": {"comp": "3Blue1Brown"},
+  "moments": [{"label": "Arithmetic codes in action", "start": 1361, "end": 1649, "cue": "Watch each next-token probability shrink the interval, so better predictions mean fewer bits"}],
+  "sources": [], "verify": {"embeddable": "allowlisted", "author": "3Blue1Brown", "timestamps": "chapters"},
+  "playback": {"provider": "YouTube", "method": "IFrame API"},
+  "discovery": {"provider": "YouTube channel: 3Blue1Brown (watch page read this run; chapters 22:41 and 27:29)", "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s"},
+  "follow": {"type": "try", "drill": "dm-calibration"}},
+ {"id": "y-cftv-open-finance", "yt": "-RChs66HHj0", "lang": "pt", "kind": "swe", "topic": "SWE", "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=-RChs66HHj0",
+  "headline": "Open Finance: o que muda pra quem programa",
+  "kicker": "SWE · APIS", "published": "2024-01-31T00:00:00Z", "evergreen": true, "spoiler": false,
+  "match": {"comp": "Dicionário do Programador"},
+  "moments": [{"label": "Assistir", "start": 0, "end": null, "cue": "Como os bancos abriram APIs e onde entra a integração do seu app"}],
+  "sources": [], "verify": {"embeddable": "allowlisted", "author": "Código Fonte TV", "timestamps": "whole-video"},
+  "playback": {"provider": "YouTube", "method": "IFrame API"},
+  "discovery": {"provider": "YouTube channel: Código Fonte TV (web search listing on youtube.com, watch page read this run)", "url": "https://www.youtube.com/watch?v=-RChs66HHj0"},
+  "follow": {"type": "try", "drill": "d-24"}}
+], "stories": []}
