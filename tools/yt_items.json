@@ -5835,64 +5835,6 @@
   "addedAt": "2026-11-25T13:43:18Z"
  },
  {
-  "id": "y-mls-ojeda-goty",
-  "yt": "QwAoz8QKO5c",
-  "lang": "en",
-  "kind": "sports",
-  "topic": "Sports",
-  "publisher": "Major League Soccer",
-  "url": "https://www.youtube.com/watch?v=QwAoz8QKO5c",
-  "headline": "Ojeda's scorpion kick against D.C. United is the 2026 MLS Goal of the Year",
-  "headlineSafe": "The 2026 MLS Goal of the Year: Ojeda's scorpion kick",
-  "kicker": "MLS · GOAL OF THE YEAR",
-  "published": "2026-11-19T00:00:00Z",
-  "spoiler": true,
-  "match": {
-   "home": "Orlando City",
-   "away": "D.C. United",
-   "comp": "MLS",
-   "date": "Oct 17, 2026",
-   "venue": "Inter.co Stadium"
-  },
-  "moments": [
-   {
-    "label": "Ojeda · scorpion kick",
-    "minute": "22'",
-    "start": 0,
-    "end": null,
-    "cue": "Watch Griezmann's lofted ball over the line, then Ojeda's heel finish inside the far post"
-   }
-  ],
-  "sources": [
-   {
-    "name": "Orlando City SC match report",
-    "url": "https://www.orlandocitysc.com/news/match-report-orlando-city-sc-dominates-in-4-1-win-over-d-c-united-x3543"
-   },
-   {
-    "name": "MLSsoccer.com",
-    "url": "https://www.mlssoccer.com/news/antoine-griezmann-martin-ojeda-dazzle-in-orlando-city-goalfest"
-   }
-  ],
-  "verify": {
-   "embeddable": "allowlisted",
-   "author": "Major League Soccer",
-   "timestamps": "whole-video"
-  },
-  "playback": {
-   "provider": "YouTube",
-   "method": "IFrame API"
-  },
-  "discovery": {
-   "provider": "Web search (youtube.com listing) + watch page metadata",
-   "url": "https://www.youtube.com/watch?v=QwAoz8QKO5c"
-  },
-  "type": "yt",
-  "follow": {
-   "type": "match"
-  },
-  "addedAt": "2026-11-25T13:43:18Z"
- },
- {
   "id": "y-3b1b-attention",
   "yt": "eMlx5fFNoYc",
   "lang": "en",
