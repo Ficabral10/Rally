@@ -1,5 +1,214 @@
 [
  {
+  "id": "y-fs-musk-altman-trial",
+  "yt": "3tbB2dffx0s",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=3tbB2dffx0s",
+  "headline": "Musk v. Altman, explained in under seven minutes",
+  "kicker": "TECH · AI",
+  "published": "2026-05-15T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 405,
+    "cue": "From OpenAI's nonprofit start to Altman's brief firing"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 405
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/i-can-t-believe-this-trial-is-real)",
+   "url": "https://www.youtube.com/watch?v=3tbB2dffx0s"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-02T01:48:13Z"
+ },
+ {
+  "id": "y-fs-weird-oss",
+  "yt": "qPuzWFvRajk",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=qPuzWFvRajk",
+  "headline": "10 weird open-source projects worth a look",
+  "kicker": "SWE · TOOLS",
+  "published": "2026-05-26T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 422,
+    "cue": "A 3D terminal, a phone over Tor and CUDA in Rust"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 422
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/10-weird-oss-projects-you-need-right-now)",
+   "url": "https://www.youtube.com/watch?v=qPuzWFvRajk"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-02T01:48:13Z"
+ },
+ {
+  "id": "y-fs-anthropic-panic",
+  "yt": "0pgCBV8CTZY",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=0pgCBV8CTZY",
+  "headline": "Is Anthropic's AI pause pitch self-serving?",
+  "kicker": "TECH · AI",
+  "published": "2026-06-09T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 303,
+    "cue": "Watch for the layoff trap paper from Boston University"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 303
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/anthropic-is-starting-to-panic)",
+   "url": "https://www.youtube.com/watch?v=0pgCBV8CTZY"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-02T01:48:13Z"
+ },
+ {
+  "id": "y-fs-last-programmers",
+  "yt": "zv6B6PQOuHE",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=zv6B6PQOuHE",
+  "headline": "The last real programmers are dying out",
+  "kicker": "SWE · CULTURE",
+  "published": "2026-10-22T15:09:31Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 355,
+    "cue": "Seven programmer stereotypes, and which one you are"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 355
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (watch page read this run)",
+   "url": "https://www.youtube.com/watch?v=zv6B6PQOuHE"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-02T01:48:13Z"
+ },
+ {
+  "id": "y-fs-security-worst-week",
+  "yt": "k2ruCf_z75I",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=k2ruCf_z75I",
+  "headline": "The worst week in cybersecurity, so far",
+  "kicker": "TECH · SECURITY",
+  "published": "2026-11-03T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "A Cursor backdoor, a drained Polymarket and an unreleased Claude getting root"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (watch page read this run)",
+   "url": "https://www.youtube.com/watch?v=k2ruCf_z75I"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-02T01:48:13Z"
+ },
+ {
   "id": "y-fs-openclaw-support",
   "yt": "FM5-R4VPArw",
   "lang": "en",

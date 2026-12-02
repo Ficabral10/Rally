@@ -1,16 +1,16 @@
 {
  "clips": [
   {
-   "id": "y-fs-claude-design",
-   "yt": "jeA-KBv0b68",
+   "id": "y-fs-security-worst-week",
+   "yt": "k2ruCf_z75I",
    "lang": "en",
    "kind": "tech",
    "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=jeA-KBv0b68",
-   "headline": "Fireship puts Claude Design to the test",
-   "kicker": "TECH · AI TOOLS",
-   "published": "2026-04-21T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=k2ruCf_z75I",
+   "headline": "The worst week in cybersecurity, so far",
+   "kicker": "TECH · SECURITY",
+   "published": "2026-11-03T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -20,8 +20,47 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 312,
-     "cue": "See where it skips the uploaded design system"
+     "end": null,
+     "cue": "A Cursor backdoor, a drained Polymarket and an unreleased Claude getting root"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (watch page read this run)",
+    "url": "https://www.youtube.com/watch?v=k2ruCf_z75I"
+   }
+  },
+  {
+   "id": "y-fs-last-programmers",
+   "yt": "zv6B6PQOuHE",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=zv6B6PQOuHE",
+   "headline": "The last real programmers are dying out",
+   "kicker": "SWE · CULTURE",
+   "published": "2026-10-22T15:09:31Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 355,
+     "cue": "Seven programmer stereotypes, and which one you are"
     }
    ],
    "sources": [],
@@ -29,28 +68,28 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 312
+    "duration": 355
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/claude-just-got-another-superpower)",
-    "url": "https://www.youtube.com/watch?v=jeA-KBv0b68"
+    "provider": "YouTube channel: Fireship (watch page read this run)",
+    "url": "https://www.youtube.com/watch?v=zv6B6PQOuHE"
    }
   },
   {
-   "id": "y-fs-io-2026",
-   "yt": "9OQ5vaYbGV0",
+   "id": "y-fs-anthropic-panic",
+   "yt": "0pgCBV8CTZY",
    "lang": "en",
    "kind": "tech",
    "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=9OQ5vaYbGV0",
-   "headline": "Everything Google shipped at I/O 2026",
+   "url": "https://www.youtube.com/watch?v=0pgCBV8CTZY",
+   "headline": "Is Anthropic's AI pause pitch self-serving?",
    "kicker": "TECH · AI",
-   "published": "2026-05-22T00:00:00Z",
+   "published": "2026-06-09T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -60,8 +99,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 343,
-     "cue": "Gemini Omni, Flash 3.5 and the TPU split in under six minutes"
+     "end": 303,
+     "cue": "Watch for the layoff trap paper from Boston University"
     }
    ],
    "sources": [],
@@ -69,28 +108,68 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 343
+    "duration": 303
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/google-s-ai-endgame-is-here-everything-you-missed-at-i-o-2026)",
-    "url": "https://www.youtube.com/watch?v=9OQ5vaYbGV0"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/anthropic-is-starting-to-panic)",
+    "url": "https://www.youtube.com/watch?v=0pgCBV8CTZY"
    }
   },
   {
-   "id": "y-fs-claude-fable",
-   "yt": "1PBRhm5ZnjU",
+   "id": "y-fs-weird-oss",
+   "yt": "qPuzWFvRajk",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=qPuzWFvRajk",
+   "headline": "10 weird open-source projects worth a look",
+   "kicker": "SWE · TOOLS",
+   "published": "2026-05-26T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 422,
+     "cue": "A 3D terminal, a phone over Tor and CUDA in Rust"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 422
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/10-weird-oss-projects-you-need-right-now)",
+    "url": "https://www.youtube.com/watch?v=qPuzWFvRajk"
+   }
+  },
+  {
+   "id": "y-fs-musk-altman-trial",
+   "yt": "3tbB2dffx0s",
    "lang": "en",
    "kind": "tech",
    "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=1PBRhm5ZnjU",
-   "headline": "Fireship's first look at Claude Fable",
+   "url": "https://www.youtube.com/watch?v=3tbB2dffx0s",
+   "headline": "Musk v. Altman, explained in under seven minutes",
    "kicker": "TECH · AI",
-   "published": "2026-06-11T00:00:00Z",
+   "published": "2026-05-15T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -100,8 +179,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 308,
-     "cue": "How Fable stacks up against Opus 4.8 and GPT 5.5"
+     "end": 405,
+     "cue": "From OpenAI's nonprofit start to Altman's brief firing"
     }
    ],
    "sources": [],
@@ -109,55 +188,15 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 308
+    "duration": 405
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/anthropic-begged-the-world-to-stop-ai-then-shipped-this)",
-    "url": "https://www.youtube.com/watch?v=1PBRhm5ZnjU"
-   }
-  },
-  {
-   "id": "y-fs-openclaw-support",
-   "yt": "FM5-R4VPArw",
-   "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=FM5-R4VPArw",
-   "headline": "An AI assistant that does family tech support",
-   "kicker": "TECH · AI AGENTS",
-   "published": "2026-04-23T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 315,
-     "cue": "Watch the Telegram bot and voice memo setup"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 315
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/i-finally-found-a-use-case-for-openclaw)",
-    "url": "https://www.youtube.com/watch?v=FM5-R4VPArw"
+    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/i-can-t-believe-this-trial-is-real)",
+    "url": "https://www.youtube.com/watch?v=3tbB2dffx0s"
    }
   }
  ],
