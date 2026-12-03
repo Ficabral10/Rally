@@ -1,5 +1,185 @@
 [
  {
+  "id": "y-cftv-supabase",
+  "type": "yt",
+  "yt": "J0qsVG4CB_s",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=J0qsVG4CB_s",
+  "headline": "Supabase, o Firebase open source em cima do Postgres",
+  "kicker": "SWE · BANCO DE DADOS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "ds-null"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Repara que por baixo é Postgres puro, então o SQL que você já sabe vale aqui"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), series 'Dicionário do Programador'",
+   "url": "https://www.youtube.com/watch?v=J0qsVG4CB_s"
+  },
+  "addedAt": "2026-12-03T05:42:19Z"
+ },
+ {
+  "id": "y-cftv-sql-injection",
+  "type": "yt",
+  "yt": "jN8QGOxdhvM",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=jN8QGOxdhvM",
+  "headline": "SQL injection, do ataque à prevenção",
+  "kicker": "SWE · SEGURANÇA",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "ds-having"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Repara como a query montada com texto do usuário vira outra query, e como o parâmetro resolve"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), series 'Dicionário do Programador'",
+   "url": "https://www.youtube.com/watch?v=jN8QGOxdhvM"
+  },
+  "addedAt": "2026-12-03T05:42:19Z"
+ },
+ {
+  "id": "y-fs-array-map",
+  "type": "yt",
+  "yt": "DC471a9qrU4",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=DC471a9qrU4",
+  "headline": "Array map in 100 seconds",
+  "kicker": "SWE · JAVASCRIPT",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-21"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Notice map hands back a new array and leaves the original alone"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), '100 Seconds' series",
+   "url": "https://www.youtube.com/watch?v=DC471a9qrU4"
+  },
+  "addedAt": "2026-12-03T05:42:19Z"
+ },
+ {
+  "id": "y-fs-drizzle",
+  "type": "yt",
+  "yt": "i_mAHOhpBSA",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=i_mAHOhpBSA",
+  "headline": "Drizzle ORM in 100 seconds",
+  "kicker": "SWE · DATABASES",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "ds-having"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch how the TypeScript calls map almost one to one onto the SQL they generate"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), '100 Seconds' series",
+   "url": "https://www.youtube.com/watch?v=i_mAHOhpBSA"
+  },
+  "addedAt": "2026-12-03T05:42:19Z"
+ },
+ {
   "id": "y-cftv-migrations",
   "type": "yt",
   "yt": "HRw1Dcxxu2k",
