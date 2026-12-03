@@ -1,5 +1,320 @@
 [
  {
+  "id": "y-cftv-compilador",
+  "type": "yt",
+  "yt": "afUiVvDUIRA",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=afUiVvDUIRA",
+  "headline": "Compilador, quem traduz seu código pra máquina",
+  "kicker": "SWE · LINGUAGENS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-24"
+  },
+  "moments": [
+   {
+    "label": "Assista",
+    "start": 0,
+    "end": null,
+    "cue": "Repara na diferença entre erro de compilação e erro em tempo de execução"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
+   "url": "https://www.youtube.com/watch?v=afUiVvDUIRA"
+  },
+  "addedAt": "2026-12-03T09:42:00Z"
+ },
+ {
+  "id": "y-cftv-cloud",
+  "type": "yt",
+  "yt": "97l0Ahu2efE",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=97l0Ahu2efE",
+  "headline": "Cloud computing, o servidor que você aluga",
+  "kicker": "SWE · INFRA",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-batching"
+  },
+  "moments": [
+   {
+    "label": "Assista",
+    "start": 0,
+    "end": null,
+    "cue": "Repara na diferença entre IaaS, PaaS e SaaS"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
+   "url": "https://www.youtube.com/watch?v=97l0Ahu2efE"
+  },
+  "addedAt": "2026-12-03T09:42:00Z"
+ },
+ {
+  "id": "y-cftv-nodejs",
+  "type": "yt",
+  "yt": "vYekSMBCCiM",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=vYekSMBCCiM",
+  "headline": "Node.js, JavaScript fora do navegador",
+  "kicker": "SWE · BACKEND",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-19"
+  },
+  "moments": [
+   {
+    "label": "Assista",
+    "start": 0,
+    "end": null,
+    "cue": "Repara por que um servidor de uma thread só aguenta tanta conexão"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
+   "url": "https://www.youtube.com/watch?v=vYekSMBCCiM"
+  },
+  "addedAt": "2026-12-03T09:42:00Z"
+ },
+ {
+  "id": "y-sq-conf-intervals",
+  "type": "yt",
+  "yt": "TqOeMYtOc1w",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=TqOeMYtOc1w",
+  "headline": "Confidence intervals, clearly explained",
+  "kicker": "MLE · STATS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-online-offline"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "See how bootstrapping builds the interval without any formula"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
+   "url": "https://www.youtube.com/watch?v=TqOeMYtOc1w"
+  },
+  "addedAt": "2026-12-03T09:42:00Z"
+ },
+ {
+  "id": "y-sq-ridge-lasso",
+  "type": "yt",
+  "yt": "Xm2C_gTAl8c",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=Xm2C_gTAl8c",
+  "headline": "Ridge vs lasso, visualized",
+  "kicker": "MLE · CLASSIC ML",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-train-score"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch which penalty can push a coefficient all the way to zero"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
+   "url": "https://www.youtube.com/watch?v=Xm2C_gTAl8c"
+  },
+  "addedAt": "2026-12-03T09:42:00Z"
+ },
+ {
+  "id": "y-sq-tsne",
+  "type": "yt",
+  "yt": "NEaUSP4YerM",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=NEaUSP4YerM",
+  "headline": "t-SNE, clearly explained",
+  "kicker": "MLE · CLASSIC ML",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-knn-cost"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch how it keeps near neighbors close and lets far points drift apart"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
+   "url": "https://www.youtube.com/watch?v=NEaUSP4YerM"
+  },
+  "addedAt": "2026-12-03T09:42:00Z"
+ },
+ {
+  "id": "y-fs-nix",
+  "type": "yt",
+  "yt": "FJVFXsNzYZQ",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=FJVFXsNzYZQ",
+  "headline": "Nix in 100 seconds",
+  "kicker": "SWE · TOOLS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-10"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Notice how Nix never changes a package in place, it builds a new one next to it"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com), '100 Seconds' series",
+   "url": "https://www.youtube.com/watch?v=FJVFXsNzYZQ"
+  },
+  "addedAt": "2026-12-03T09:42:00Z"
+ },
+ {
   "id": "y-cftv-supabase",
   "type": "yt",
   "yt": "J0qsVG4CB_s",

@@ -1,16 +1,16 @@
 {
  "clips": [
   {
-   "id": "y-fs-drizzle",
+   "id": "y-fs-nix",
    "type": "yt",
-   "yt": "i_mAHOhpBSA",
+   "yt": "FJVFXsNzYZQ",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=i_mAHOhpBSA",
-   "headline": "Drizzle ORM in 100 seconds",
-   "kicker": "SWE · DATABASES",
+   "url": "https://www.youtube.com/watch?v=FJVFXsNzYZQ",
+   "headline": "Nix in 100 seconds",
+   "kicker": "SWE · TOOLS",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
@@ -19,14 +19,14 @@
    },
    "follow": {
     "type": "try",
-    "drill": "ds-having"
+    "drill": "d-10"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch how the TypeScript calls map almost one to one onto the SQL they generate"
+     "cue": "Notice how Nix never changes a package in place, it builds a new one next to it"
     }
    ],
    "sources": [],
@@ -41,42 +41,42 @@
    },
    "discovery": {
     "provider": "Web search (youtube.com), '100 Seconds' series",
-    "url": "https://www.youtube.com/watch?v=i_mAHOhpBSA"
+    "url": "https://www.youtube.com/watch?v=FJVFXsNzYZQ"
    }
   },
   {
-   "id": "y-fs-array-map",
+   "id": "y-sq-tsne",
    "type": "yt",
-   "yt": "DC471a9qrU4",
+   "yt": "NEaUSP4YerM",
    "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=DC471a9qrU4",
-   "headline": "Array map in 100 seconds",
-   "kicker": "SWE · JAVASCRIPT",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=NEaUSP4YerM",
+   "headline": "t-SNE, clearly explained",
+   "kicker": "MLE · CLASSIC ML",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "Fireship"
+    "comp": "StatQuest"
    },
    "follow": {
     "type": "try",
-    "drill": "d-21"
+    "drill": "dm-knn-cost"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Notice map hands back a new array and leaves the original alone"
+     "cue": "Watch how it keeps near neighbors close and lets far points drift apart"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "Fireship",
+    "author": "StatQuest with Josh Starmer",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -84,21 +84,109 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com), '100 Seconds' series",
-    "url": "https://www.youtube.com/watch?v=DC471a9qrU4"
+    "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
+    "url": "https://www.youtube.com/watch?v=NEaUSP4YerM"
    }
   },
   {
-   "id": "y-cftv-sql-injection",
+   "id": "y-sq-ridge-lasso",
    "type": "yt",
-   "yt": "jN8QGOxdhvM",
+   "yt": "Xm2C_gTAl8c",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=Xm2C_gTAl8c",
+   "headline": "Ridge vs lasso, visualized",
+   "kicker": "MLE · CLASSIC ML",
+   "published": "2024-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-train-score"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch which penalty can push a coefficient all the way to zero"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
+    "url": "https://www.youtube.com/watch?v=Xm2C_gTAl8c"
+   }
+  },
+  {
+   "id": "y-sq-conf-intervals",
+   "type": "yt",
+   "yt": "TqOeMYtOc1w",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=TqOeMYtOc1w",
+   "headline": "Confidence intervals, clearly explained",
+   "kicker": "MLE · STATS",
+   "published": "2024-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-online-offline"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "See how bootstrapping builds the interval without any formula"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
+    "url": "https://www.youtube.com/watch?v=TqOeMYtOc1w"
+   }
+  },
+  {
+   "id": "y-cftv-nodejs",
+   "type": "yt",
+   "yt": "vYekSMBCCiM",
    "lang": "pt",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=jN8QGOxdhvM",
-   "headline": "SQL injection, do ataque à prevenção",
-   "kicker": "SWE · SEGURANÇA",
+   "url": "https://www.youtube.com/watch?v=vYekSMBCCiM",
+   "headline": "Node.js, JavaScript fora do navegador",
+   "kicker": "SWE · BACKEND",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
@@ -107,14 +195,14 @@
    },
    "follow": {
     "type": "try",
-    "drill": "ds-having"
+    "drill": "d-19"
    },
    "moments": [
     {
-     "label": "Assistir",
+     "label": "Assista",
      "start": 0,
      "end": null,
-     "cue": "Repara como a query montada com texto do usuário vira outra query, e como o parâmetro resolve"
+     "cue": "Repara por que um servidor de uma thread só aguenta tanta conexão"
     }
    ],
    "sources": [],
@@ -128,21 +216,21 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com), series 'Dicionário do Programador'",
-    "url": "https://www.youtube.com/watch?v=jN8QGOxdhvM"
+    "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
+    "url": "https://www.youtube.com/watch?v=vYekSMBCCiM"
    }
   },
   {
-   "id": "y-cftv-supabase",
+   "id": "y-cftv-cloud",
    "type": "yt",
-   "yt": "J0qsVG4CB_s",
+   "yt": "97l0Ahu2efE",
    "lang": "pt",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=J0qsVG4CB_s",
-   "headline": "Supabase, o Firebase open source em cima do Postgres",
-   "kicker": "SWE · BANCO DE DADOS",
+   "url": "https://www.youtube.com/watch?v=97l0Ahu2efE",
+   "headline": "Cloud computing, o servidor que você aluga",
+   "kicker": "SWE · INFRA",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
@@ -151,14 +239,14 @@
    },
    "follow": {
     "type": "try",
-    "drill": "ds-null"
+    "drill": "dm-batching"
    },
    "moments": [
     {
-     "label": "Assistir",
+     "label": "Assista",
      "start": 0,
      "end": null,
-     "cue": "Repara que por baixo é Postgres puro, então o SQL que você já sabe vale aqui"
+     "cue": "Repara na diferença entre IaaS, PaaS e SaaS"
     }
    ],
    "sources": [],
@@ -172,8 +260,52 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com), series 'Dicionário do Programador'",
-    "url": "https://www.youtube.com/watch?v=J0qsVG4CB_s"
+    "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
+    "url": "https://www.youtube.com/watch?v=97l0Ahu2efE"
+   }
+  },
+  {
+   "id": "y-cftv-compilador",
+   "type": "yt",
+   "yt": "afUiVvDUIRA",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=afUiVvDUIRA",
+   "headline": "Compilador, quem traduz seu código pra máquina",
+   "kicker": "SWE · LINGUAGENS",
+   "published": "2024-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Dicionário do Programador"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "d-24"
+   },
+   "moments": [
+    {
+     "label": "Assista",
+     "start": 0,
+     "end": null,
+     "cue": "Repara na diferença entre erro de compilação e erro em tempo de execução"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Código Fonte TV",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
+    "url": "https://www.youtube.com/watch?v=afUiVvDUIRA"
    }
   }
  ],
