@@ -1,38 +1,34 @@
 {
  "clips": [
   {
-   "id": "y-sq-rnn",
+   "id": "y-fs-kimi-k31",
    "type": "yt",
-   "yt": "AsNTP8Kwu80",
+   "yt": "G_em1hHPnXY",
    "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80",
-   "headline": "Recurrent neural networks, clearly explained",
-   "kicker": "MLE · DEEP LEARNING",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
+   "kind": "tech",
+   "topic": "Tech",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=G_em1hHPnXY",
+   "headline": "Kimi K3.1: a free open-weight model that gets close to Opus",
+   "kicker": "TECH · AI MODELS",
+   "published": "2026-10-26T00:00:00Z",
+   "evergreen": false,
    "spoiler": false,
    "match": {
-    "comp": "StatQuest"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-time-split"
+    "comp": "Fireship"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch the same weights get reused at every step, and why that makes long sequences hard"
+     "cue": "Watch where the benchmark claims hold up and where they don't"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
+    "author": "Fireship",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -40,43 +36,39 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: StatQuest with Josh Starmer",
-    "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80"
+    "provider": "YouTube channel: Fireship",
+    "url": "https://www.youtube.com/watch?v=G_em1hHPnXY"
    }
   },
   {
-   "id": "y-sq-seq2seq",
+   "id": "y-fs-devday26",
    "type": "yt",
-   "yt": "L8HKweZIOmg",
+   "yt": "No-JPdFvYWU",
    "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=L8HKweZIOmg",
-   "headline": "Seq2seq: encoder-decoder networks, step by step",
-   "kicker": "MLE · DEEP LEARNING",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
+   "kind": "tech",
+   "topic": "Tech",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=No-JPdFvYWU",
+   "headline": "What OpenAI shipped at Dev Day 2026, and what's actually useful",
+   "kicker": "TECH · AI",
+   "published": "2026-10-01T00:00:00Z",
+   "evergreen": false,
    "spoiler": false,
    "match": {
-    "comp": "StatQuest"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-train-score"
+    "comp": "Fireship"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "The encoder squeezes the whole input into one context vector, then the decoder unrolls it"
+     "cue": "Watch for the one announcement he thinks devs can build a business on"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
+    "author": "Fireship",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -84,43 +76,39 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: StatQuest with Josh Starmer",
-    "url": "https://www.youtube.com/watch?v=L8HKweZIOmg"
+    "provider": "YouTube channel: Fireship",
+    "url": "https://www.youtube.com/watch?v=No-JPdFvYWU"
    }
   },
   {
-   "id": "y-sq-tensors",
+   "id": "y-cftv-regexp",
    "type": "yt",
-   "yt": "L35fFDpwIM4",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=L35fFDpwIM4",
-   "headline": "Tensors for neural networks, minus the jargon",
-   "kicker": "MLE · DEEP LEARNING",
-   "published": "2024-01-01T00:00:00Z",
+   "yt": "IVcbytKjL4U",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=IVcbytKjL4U",
+   "headline": "RegExp, o padrão que caça texto",
+   "kicker": "SWE · FUNDAMENTOS",
+   "published": "2018-12-10T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "StatQuest"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-batching"
+    "comp": "Dicionário do Programador"
    },
    "moments": [
     {
-     "label": "Watch",
+     "label": "Assistir",
      "start": 0,
      "end": null,
-     "cue": "Tensors are just arrays that know how to run fast on a GPU and track gradients"
+     "cue": "Como um padrão curto valida e-mail, telefone e afins"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
+    "author": "Código Fonte TV",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -128,8 +116,56 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: StatQuest with Josh Starmer",
-    "url": "https://www.youtube.com/watch?v=L35fFDpwIM4"
+    "provider": "YouTube channel: Código Fonte TV",
+    "url": "https://www.youtube.com/watch?v=IVcbytKjL4U"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dx-boundary-test"
+   }
+  },
+  {
+   "id": "y-cftv-websocket",
+   "type": "yt",
+   "yt": "T4unNrKogSA",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=T4unNrKogSA",
+   "headline": "WebSocket, a conexão que fica aberta",
+   "kicker": "SWE · WEB",
+   "published": "2019-06-10T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Dicionário do Programador"
+   },
+   "moments": [
+    {
+     "label": "Assistir",
+     "start": 0,
+     "end": null,
+     "cue": "Por que chat e jogo online não vivem de requisição HTTP comum"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Código Fonte TV",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Código Fonte TV",
+    "url": "https://www.youtube.com/watch?v=T4unNrKogSA"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "d-19"
    }
   }
  ],

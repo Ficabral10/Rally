@@ -1,5 +1,177 @@
 [
  {
+  "id": "y-cftv-websocket",
+  "type": "yt",
+  "yt": "T4unNrKogSA",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=T4unNrKogSA",
+  "headline": "WebSocket, a conexão que fica aberta",
+  "kicker": "SWE · WEB",
+  "published": "2019-06-10T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Por que chat e jogo online não vivem de requisição HTTP comum"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=T4unNrKogSA"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-19"
+  },
+  "addedAt": "2026-12-03T17:48:31Z"
+ },
+ {
+  "id": "y-cftv-regexp",
+  "type": "yt",
+  "yt": "IVcbytKjL4U",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=IVcbytKjL4U",
+  "headline": "RegExp, o padrão que caça texto",
+  "kicker": "SWE · FUNDAMENTOS",
+  "published": "2018-12-10T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Dicionário do Programador"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Como um padrão curto valida e-mail, telefone e afins"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=IVcbytKjL4U"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-boundary-test"
+  },
+  "addedAt": "2026-12-03T17:48:31Z"
+ },
+ {
+  "id": "y-fs-devday26",
+  "type": "yt",
+  "yt": "No-JPdFvYWU",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "Tech",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=No-JPdFvYWU",
+  "headline": "What OpenAI shipped at Dev Day 2026, and what's actually useful",
+  "kicker": "TECH · AI",
+  "published": "2026-10-01T00:00:00Z",
+  "evergreen": false,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch for the one announcement he thinks devs can build a business on"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship",
+   "url": "https://www.youtube.com/watch?v=No-JPdFvYWU"
+  },
+  "addedAt": "2026-12-03T17:48:31Z"
+ },
+ {
+  "id": "y-fs-kimi-k31",
+  "type": "yt",
+  "yt": "G_em1hHPnXY",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "Tech",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=G_em1hHPnXY",
+  "headline": "Kimi K3.1: a free open-weight model that gets close to Opus",
+  "kicker": "TECH · AI MODELS",
+  "published": "2026-10-26T00:00:00Z",
+  "evergreen": false,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch where the benchmark claims hold up and where they don't"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship",
+   "url": "https://www.youtube.com/watch?v=G_em1hHPnXY"
+  },
+  "addedAt": "2026-12-03T17:48:31Z"
+ },
+ {
   "id": "y-sq-tensors",
   "type": "yt",
   "yt": "L35fFDpwIM4",
