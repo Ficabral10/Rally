@@ -1,5 +1,140 @@
 [
  {
+  "id": "y-sq-tensors",
+  "type": "yt",
+  "yt": "L35fFDpwIM4",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=L35fFDpwIM4",
+  "headline": "Tensors for neural networks, minus the jargon",
+  "kicker": "MLE · DEEP LEARNING",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-batching"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Tensors are just arrays that know how to run fast on a GPU and track gradients"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=L35fFDpwIM4"
+  },
+  "addedAt": "2026-12-03T13:42:21Z"
+ },
+ {
+  "id": "y-sq-seq2seq",
+  "type": "yt",
+  "yt": "L8HKweZIOmg",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=L8HKweZIOmg",
+  "headline": "Seq2seq: encoder-decoder networks, step by step",
+  "kicker": "MLE · DEEP LEARNING",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-train-score"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "The encoder squeezes the whole input into one context vector, then the decoder unrolls it"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=L8HKweZIOmg"
+  },
+  "addedAt": "2026-12-03T13:42:21Z"
+ },
+ {
+  "id": "y-sq-rnn",
+  "type": "yt",
+  "yt": "AsNTP8Kwu80",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80",
+  "headline": "Recurrent neural networks, clearly explained",
+  "kicker": "MLE · DEEP LEARNING",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-time-split"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch the same weights get reused at every step, and why that makes long sequences hard"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80"
+  },
+  "addedAt": "2026-12-03T13:42:21Z"
+ },
+ {
   "id": "y-cftv-compilador",
   "type": "yt",
   "yt": "afUiVvDUIRA",

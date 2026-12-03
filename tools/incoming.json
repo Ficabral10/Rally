@@ -1,60 +1,16 @@
 {
  "clips": [
   {
-   "id": "y-fs-nix",
+   "id": "y-sq-rnn",
    "type": "yt",
-   "yt": "FJVFXsNzYZQ",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=FJVFXsNzYZQ",
-   "headline": "Nix in 100 seconds",
-   "kicker": "SWE · TOOLS",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-10"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "Notice how Nix never changes a package in place, it builds a new one next to it"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (youtube.com), '100 Seconds' series",
-    "url": "https://www.youtube.com/watch?v=FJVFXsNzYZQ"
-   }
-  },
-  {
-   "id": "y-sq-tsne",
-   "type": "yt",
-   "yt": "NEaUSP4YerM",
+   "yt": "AsNTP8Kwu80",
    "lang": "en",
    "kind": "mle",
    "topic": "MLE",
    "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=NEaUSP4YerM",
-   "headline": "t-SNE, clearly explained",
-   "kicker": "MLE · CLASSIC ML",
+   "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80",
+   "headline": "Recurrent neural networks, clearly explained",
+   "kicker": "MLE · DEEP LEARNING",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
@@ -63,14 +19,14 @@
    },
    "follow": {
     "type": "try",
-    "drill": "dm-knn-cost"
+    "drill": "dm-time-split"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch how it keeps near neighbors close and lets far points drift apart"
+     "cue": "Watch the same weights get reused at every step, and why that makes long sequences hard"
     }
    ],
    "sources": [],
@@ -84,21 +40,21 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
-    "url": "https://www.youtube.com/watch?v=NEaUSP4YerM"
+    "provider": "YouTube channel: StatQuest with Josh Starmer",
+    "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80"
    }
   },
   {
-   "id": "y-sq-ridge-lasso",
+   "id": "y-sq-seq2seq",
    "type": "yt",
-   "yt": "Xm2C_gTAl8c",
+   "yt": "L8HKweZIOmg",
    "lang": "en",
    "kind": "mle",
    "topic": "MLE",
    "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=Xm2C_gTAl8c",
-   "headline": "Ridge vs lasso, visualized",
-   "kicker": "MLE · CLASSIC ML",
+   "url": "https://www.youtube.com/watch?v=L8HKweZIOmg",
+   "headline": "Seq2seq: encoder-decoder networks, step by step",
+   "kicker": "MLE · DEEP LEARNING",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
@@ -114,7 +70,7 @@
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch which penalty can push a coefficient all the way to zero"
+     "cue": "The encoder squeezes the whole input into one context vector, then the decoder unrolls it"
     }
    ],
    "sources": [],
@@ -128,21 +84,21 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
-    "url": "https://www.youtube.com/watch?v=Xm2C_gTAl8c"
+    "provider": "YouTube channel: StatQuest with Josh Starmer",
+    "url": "https://www.youtube.com/watch?v=L8HKweZIOmg"
    }
   },
   {
-   "id": "y-sq-conf-intervals",
+   "id": "y-sq-tensors",
    "type": "yt",
-   "yt": "TqOeMYtOc1w",
+   "yt": "L35fFDpwIM4",
    "lang": "en",
    "kind": "mle",
    "topic": "MLE",
    "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=TqOeMYtOc1w",
-   "headline": "Confidence intervals, clearly explained",
-   "kicker": "MLE · STATS",
+   "url": "https://www.youtube.com/watch?v=L35fFDpwIM4",
+   "headline": "Tensors for neural networks, minus the jargon",
+   "kicker": "MLE · DEEP LEARNING",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
@@ -151,14 +107,14 @@
    },
    "follow": {
     "type": "try",
-    "drill": "dm-online-offline"
+    "drill": "dm-batching"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "See how bootstrapping builds the interval without any formula"
+     "cue": "Tensors are just arrays that know how to run fast on a GPU and track gradients"
     }
    ],
    "sources": [],
@@ -172,140 +128,8 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com), StatQuest 'Clearly Explained' series",
-    "url": "https://www.youtube.com/watch?v=TqOeMYtOc1w"
-   }
-  },
-  {
-   "id": "y-cftv-nodejs",
-   "type": "yt",
-   "yt": "vYekSMBCCiM",
-   "lang": "pt",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=vYekSMBCCiM",
-   "headline": "Node.js, JavaScript fora do navegador",
-   "kicker": "SWE · BACKEND",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Dicionário do Programador"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-19"
-   },
-   "moments": [
-    {
-     "label": "Assista",
-     "start": 0,
-     "end": null,
-     "cue": "Repara por que um servidor de uma thread só aguenta tanta conexão"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
-    "url": "https://www.youtube.com/watch?v=vYekSMBCCiM"
-   }
-  },
-  {
-   "id": "y-cftv-cloud",
-   "type": "yt",
-   "yt": "97l0Ahu2efE",
-   "lang": "pt",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=97l0Ahu2efE",
-   "headline": "Cloud computing, o servidor que você aluga",
-   "kicker": "SWE · INFRA",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Dicionário do Programador"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-batching"
-   },
-   "moments": [
-    {
-     "label": "Assista",
-     "start": 0,
-     "end": null,
-     "cue": "Repara na diferença entre IaaS, PaaS e SaaS"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
-    "url": "https://www.youtube.com/watch?v=97l0Ahu2efE"
-   }
-  },
-  {
-   "id": "y-cftv-compilador",
-   "type": "yt",
-   "yt": "afUiVvDUIRA",
-   "lang": "pt",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=afUiVvDUIRA",
-   "headline": "Compilador, quem traduz seu código pra máquina",
-   "kicker": "SWE · LINGUAGENS",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Dicionário do Programador"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-24"
-   },
-   "moments": [
-    {
-     "label": "Assista",
-     "start": 0,
-     "end": null,
-     "cue": "Repara na diferença entre erro de compilação e erro em tempo de execução"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (youtube.com), 'Dicionário do Programador' series",
-    "url": "https://www.youtube.com/watch?v=afUiVvDUIRA"
+    "provider": "YouTube channel: StatQuest with Josh Starmer",
+    "url": "https://www.youtube.com/watch?v=L35fFDpwIM4"
    }
   }
  ],
