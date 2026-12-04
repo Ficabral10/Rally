@@ -1,33 +1,33 @@
 {
  "clips": [
   {
-   "id": "y-cftv-graphql",
-   "yt": "xbLpIhCsIdg",
-   "lang": "pt",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=xbLpIhCsIdg",
-   "headline": "GraphQL, você pede só o que precisa",
-   "kicker": "SWE · APIS",
-   "published": "2019-01-28T00:00:00Z",
+   "id": "y-3b1b-medical-test",
+   "yt": "lG4VkPoG3ko",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=lG4VkPoG3ko",
+   "headline": "The medical test paradox, and a better Bayes' rule",
+   "kicker": "MLE · PROBABILITY",
+   "published": "2020-12-22T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "Código Fonte TV"
+    "comp": "3Blue1Brown"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Repara como o cliente escolhe os campos em vez de receber tudo que a rota devolve"
+     "cue": "Watch how a 90% accurate test can still leave you probably fine"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
+    "author": "3Blue1Brown",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -35,42 +35,86 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Código Fonte TV (watch page read this run; oEmbed blocked)",
-    "url": "https://www.youtube.com/watch?v=xbLpIhCsIdg"
+    "provider": "YouTube channel: 3Blue1Brown (watch page read this run; oEmbed blocked)",
+    "url": "https://www.youtube.com/watch?v=lG4VkPoG3ko"
    },
    "follow": {
     "type": "try",
-    "drill": "d-24"
+    "drill": "dx-rare-screen"
    }
   },
   {
-   "id": "y-cftv-webpack",
-   "yt": "PcWOAYbTc9Y",
-   "lang": "pt",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=PcWOAYbTc9Y",
-   "headline": "webpack, o empacotador do front-end",
-   "kicker": "SWE · FRONT-END",
-   "published": "2019-03-04T00:00:00Z",
+   "id": "y-sq-lstm",
+   "yt": "YCzL96nL7j0",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=YCzL96nL7j0",
+   "headline": "LSTMs, clearly explained",
+   "kicker": "MLE · DEEP LEARNING",
+   "published": "2022-11-07T05:00:15Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "Código Fonte TV"
+    "comp": "StatQuest with Josh Starmer"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Repara como um monte de módulo vira um bundle só pro navegador"
+     "cue": "Watch the long-term and short-term paths split so old info doesn't fade out"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
+    "author": "StatQuest with Josh Starmer",
+    "timestamps": "whole-video",
+    "duration": 1245
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: StatQuest with Josh Starmer (watch page read this run; oEmbed blocked)",
+    "url": "https://www.youtube.com/watch?v=YCzL96nL7j0"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-time-split"
+   }
+  },
+  {
+   "id": "y-sq-gb-classification",
+   "yt": "jxuNLH5dXCs",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=jxuNLH5dXCs",
+   "headline": "Gradient boost for classification, tree by tree",
+   "kicker": "MLE · ENSEMBLES",
+   "published": "2019-04-08T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest with Josh Starmer"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch each tree nudge the log(odds) and how that turns into a probability"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -78,12 +122,12 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Código Fonte TV (watch page read this run; oEmbed blocked)",
-    "url": "https://www.youtube.com/watch?v=PcWOAYbTc9Y"
+    "provider": "YouTube channel: StatQuest with Josh Starmer (watch page read this run; oEmbed blocked)",
+    "url": "https://www.youtube.com/watch?v=jxuNLH5dXCs"
    },
    "follow": {
     "type": "try",
-    "drill": "d-29"
+    "drill": "dm-calibration"
    }
   }
  ],
