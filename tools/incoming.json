@@ -1,33 +1,33 @@
 {
  "clips": [
   {
-   "id": "y-3b1b-medical-test",
-   "yt": "lG4VkPoG3ko",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=lG4VkPoG3ko",
-   "headline": "The medical test paradox, and a better Bayes' rule",
-   "kicker": "MLE · PROBABILITY",
-   "published": "2020-12-22T00:00:00Z",
+   "id": "y-cftv-pipeline",
+   "yt": "AZtTd3pFVTY",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=AZtTd3pFVTY",
+   "headline": "Pipeline de CI/CD, do commit ao deploy",
+   "kicker": "SWE · DEVOPS",
+   "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "3Blue1Brown"
+    "comp": "Código Fonte TV"
    },
    "moments": [
     {
-     "label": "Watch",
+     "label": "Assista",
      "start": 0,
      "end": null,
-     "cue": "Watch how a 90% accurate test can still leave you probably fine"
+     "cue": "Veja cada etapa que roda sozinha entre o push e a produção"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "3Blue1Brown",
+    "author": "Código Fonte TV",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -35,25 +35,103 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: 3Blue1Brown (watch page read this run; oEmbed blocked)",
-    "url": "https://www.youtube.com/watch?v=lG4VkPoG3ko"
+    "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
+    "url": "https://www.youtube.com/watch?v=AZtTd3pFVTY"
    },
    "follow": {
     "type": "try",
-    "drill": "dx-rare-screen"
+    "drill": "dx-boundary-test"
    }
   },
   {
-   "id": "y-sq-lstm",
-   "yt": "YCzL96nL7j0",
+   "id": "y-cftv-oauth2",
+   "yt": "z-RuvnMlw34",
+   "lang": "pt",
+   "kind": "tech",
+   "topic": "Tech",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=z-RuvnMlw34",
+   "headline": "OAuth 2, o login com Google sem entregar sua senha",
+   "kicker": "TECH · SEGURANÇA",
+   "published": "2024-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Código Fonte TV"
+   },
+   "moments": [
+    {
+     "label": "Assista",
+     "start": 0,
+     "end": null,
+     "cue": "Repare em quem guarda a senha e quem só recebe o token"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Código Fonte TV",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
+    "url": "https://www.youtube.com/watch?v=z-RuvnMlw34"
+   }
+  },
+  {
+   "id": "y-cftv-jwt",
+   "yt": "Gyq-yeot8qM",
+   "lang": "pt",
+   "kind": "tech",
+   "topic": "Tech",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=Gyq-yeot8qM",
+   "headline": "JWT, o token que carrega quem você é",
+   "kicker": "TECH · SEGURANÇA",
+   "published": "2024-01-01T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Código Fonte TV"
+   },
+   "moments": [
+    {
+     "label": "Assista",
+     "start": 0,
+     "end": null,
+     "cue": "Veja as três partes do token e por que a assinatura importa"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Código Fonte TV",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
+    "url": "https://www.youtube.com/watch?v=Gyq-yeot8qM"
+   }
+  },
+  {
+   "id": "y-sq-pca-steps",
+   "yt": "FgakZw6K1QQ",
    "lang": "en",
    "kind": "mle",
    "topic": "MLE",
    "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=YCzL96nL7j0",
-   "headline": "LSTMs, clearly explained",
-   "kicker": "MLE · DEEP LEARNING",
-   "published": "2022-11-07T05:00:15Z",
+   "url": "https://www.youtube.com/watch?v=FgakZw6K1QQ",
+   "headline": "PCA, step by step",
+   "kicker": "MLE · CLASSIC ML",
+   "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -64,51 +142,7 @@
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch the long-term and short-term paths split so old info doesn't fade out"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
-    "timestamps": "whole-video",
-    "duration": 1245
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: StatQuest with Josh Starmer (watch page read this run; oEmbed blocked)",
-    "url": "https://www.youtube.com/watch?v=YCzL96nL7j0"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-time-split"
-   }
-  },
-  {
-   "id": "y-sq-gb-classification",
-   "yt": "jxuNLH5dXCs",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=jxuNLH5dXCs",
-   "headline": "Gradient boost for classification, tree by tree",
-   "kicker": "MLE · ENSEMBLES",
-   "published": "2019-04-08T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "StatQuest with Josh Starmer"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "Watch each tree nudge the log(odds) and how that turns into a probability"
+     "cue": "Watch the best-fit line become PC1, then read the variance each PC explains"
     }
    ],
    "sources": [],
@@ -122,12 +156,12 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: StatQuest with Josh Starmer (watch page read this run; oEmbed blocked)",
-    "url": "https://www.youtube.com/watch?v=jxuNLH5dXCs"
+    "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
+    "url": "https://www.youtube.com/watch?v=FgakZw6K1QQ"
    },
    "follow": {
     "type": "try",
-    "drill": "dm-calibration"
+    "drill": "dm-leak-scaler"
    }
   }
  ],

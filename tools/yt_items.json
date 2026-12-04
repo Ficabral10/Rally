@@ -1,5 +1,177 @@
 [
  {
+  "id": "y-sq-pca-steps",
+  "yt": "FgakZw6K1QQ",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=FgakZw6K1QQ",
+  "headline": "PCA, step by step",
+  "kicker": "MLE · CLASSIC ML",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch the best-fit line become PC1, then read the variance each PC explains"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
+   "url": "https://www.youtube.com/watch?v=FgakZw6K1QQ"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-leak-scaler"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-04T21:42:23Z"
+ },
+ {
+  "id": "y-cftv-jwt",
+  "yt": "Gyq-yeot8qM",
+  "lang": "pt",
+  "kind": "tech",
+  "topic": "Tech",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=Gyq-yeot8qM",
+  "headline": "JWT, o token que carrega quem você é",
+  "kicker": "TECH · SEGURANÇA",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Assista",
+    "start": 0,
+    "end": null,
+    "cue": "Veja as três partes do token e por que a assinatura importa"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
+   "url": "https://www.youtube.com/watch?v=Gyq-yeot8qM"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-04T21:42:23Z"
+ },
+ {
+  "id": "y-cftv-oauth2",
+  "yt": "z-RuvnMlw34",
+  "lang": "pt",
+  "kind": "tech",
+  "topic": "Tech",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=z-RuvnMlw34",
+  "headline": "OAuth 2, o login com Google sem entregar sua senha",
+  "kicker": "TECH · SEGURANÇA",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Assista",
+    "start": 0,
+    "end": null,
+    "cue": "Repare em quem guarda a senha e quem só recebe o token"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
+   "url": "https://www.youtube.com/watch?v=z-RuvnMlw34"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-04T21:42:23Z"
+ },
+ {
+  "id": "y-cftv-pipeline",
+  "yt": "AZtTd3pFVTY",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=AZtTd3pFVTY",
+  "headline": "Pipeline de CI/CD, do commit ao deploy",
+  "kicker": "SWE · DEVOPS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Assista",
+    "start": 0,
+    "end": null,
+    "cue": "Veja cada etapa que roda sozinha entre o push e a produção"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
+   "url": "https://www.youtube.com/watch?v=AZtTd3pFVTY"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-boundary-test"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-04T21:42:23Z"
+ },
+ {
   "id": "y-sq-gb-classification",
   "yt": "jxuNLH5dXCs",
   "lang": "en",
