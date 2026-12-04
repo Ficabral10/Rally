@@ -1,1 +1,126 @@
-{"clips": [], "stories": []}
+{
+ "clips": [
+  {
+   "id": "y-3b1b-prob-zero",
+   "yt": "ZA4JkHKZM50",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=ZA4JkHKZM50",
+   "headline": "Why probability 0 doesn't mean impossible",
+   "kicker": "MLE · PROBABILITY",
+   "published": "2020-04-12T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "3Blue1Brown"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch how a density gives every single point zero probability, yet ranges still add up"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "3Blue1Brown",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: 3Blue1Brown (watch page read this run; oEmbed blocked)",
+    "url": "https://www.youtube.com/watch?v=ZA4JkHKZM50"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-calibration"
+   }
+  },
+  {
+   "id": "y-prime-rust-100",
+   "yt": "APfS3vgV9pU",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "The PrimeTime",
+   "url": "https://www.youtube.com/watch?v=APfS3vgV9pU",
+   "headline": "100 Seconds of Rust, reacted",
+   "kicker": "SWE · REACTS",
+   "published": "2023-02-15T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "The PrimeTime"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "The PrimeTime",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube search (watch page read this run)",
+    "url": "https://www.youtube.com/watch?v=APfS3vgV9pU"
+   }
+  },
+  {
+   "id": "y-prime-bf-100",
+   "yt": "NAwAeOATEfg",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "The PrimeTime",
+   "url": "https://www.youtube.com/watch?v=NAwAeOATEfg",
+   "headline": "Brainf**k in 100 seconds, reacted",
+   "kicker": "SWE · REACTS",
+   "published": "2023-02-15T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "The PrimeTime"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "The PrimeTime",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube search (watch page read this run)",
+    "url": "https://www.youtube.com/watch?v=NAwAeOATEfg"
+   }
+  }
+ ],
+ "stories": []
+}
