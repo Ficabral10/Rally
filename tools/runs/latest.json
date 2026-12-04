@@ -1,15 +1,23 @@
 {
- "at": "2026-12-03T21:42:24Z",
+ "at": "2026-12-04T01:43:39Z",
  "found": 2,
- "clipsAdded": [
-  "y-fs-rust-trusted-code",
-  "y-fs-burn-30m-js"
- ],
+ "clipsAdded": [],
  "storiesAdded": [],
- "dropped": [],
+ "dropped": [
+  {
+   "id": "y-claude-five-ways-work",
+   "headline": "Five new ways to use Claude at work",
+   "why": "publisher 'Claude' isn't on the official list (likely a reupload)"
+  },
+  {
+   "id": "y-claude-farm-season",
+   "headline": "A season on the farm with AI",
+   "why": "publisher 'Claude' isn't on the official list (likely a reupload)"
+  }
+ ],
  "expired": 0,
  "inventory": 340,
  "inline": 340,
  "portuguese": 51,
- "build": "run-1203-2142-340"
+ "build": "run-1204-0143-340"
 }
