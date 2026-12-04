@@ -1,25 +1,15 @@
 {
- "at": "2026-12-04T09:46:35Z",
- "found": 3,
+ "at": "2026-12-04T13:42:26Z",
+ "found": 2,
  "clipsAdded": [
-  "y-3b1b-prob-zero"
+  "y-cftv-graphql",
+  "y-cftv-webpack"
  ],
  "storiesAdded": [],
- "dropped": [
-  {
-   "id": "y-prime-rust-100",
-   "headline": "100 Seconds of Rust, reacted",
-   "why": "publisher 'The PrimeTime' isn't on the official list (likely a reupload)"
-  },
-  {
-   "id": "y-prime-bf-100",
-   "headline": "Brainf**k in 100 seconds, reacted",
-   "why": "publisher 'The PrimeTime' isn't on the official list (likely a reupload)"
-  }
- ],
+ "dropped": [],
  "expired": 0,
- "inventory": 341,
- "inline": 341,
- "portuguese": 51,
- "build": "run-1204-0946-341"
+ "inventory": 343,
+ "inline": 343,
+ "portuguese": 53,
+ "build": "run-1204-1342-343"
 }

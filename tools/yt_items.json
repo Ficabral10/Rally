@@ -1,5 +1,95 @@
 [
  {
+  "id": "y-cftv-webpack",
+  "yt": "PcWOAYbTc9Y",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=PcWOAYbTc9Y",
+  "headline": "webpack, o empacotador do front-end",
+  "kicker": "SWE · FRONT-END",
+  "published": "2019-03-04T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Repara como um monte de módulo vira um bundle só pro navegador"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (watch page read this run; oEmbed blocked)",
+   "url": "https://www.youtube.com/watch?v=PcWOAYbTc9Y"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-29"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-04T13:42:26Z"
+ },
+ {
+  "id": "y-cftv-graphql",
+  "yt": "xbLpIhCsIdg",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=xbLpIhCsIdg",
+  "headline": "GraphQL, você pede só o que precisa",
+  "kicker": "SWE · APIS",
+  "published": "2019-01-28T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Repara como o cliente escolhe os campos em vez de receber tudo que a rota devolve"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (watch page read this run; oEmbed blocked)",
+   "url": "https://www.youtube.com/watch?v=xbLpIhCsIdg"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-24"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-04T13:42:26Z"
+ },
+ {
   "id": "y-3b1b-prob-zero",
   "yt": "ZA4JkHKZM50",
   "lang": "en",

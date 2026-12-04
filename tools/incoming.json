@@ -1,33 +1,33 @@
 {
  "clips": [
   {
-   "id": "y-3b1b-prob-zero",
-   "yt": "ZA4JkHKZM50",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=ZA4JkHKZM50",
-   "headline": "Why probability 0 doesn't mean impossible",
-   "kicker": "MLE · PROBABILITY",
-   "published": "2020-04-12T00:00:00Z",
+   "id": "y-cftv-graphql",
+   "yt": "xbLpIhCsIdg",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=xbLpIhCsIdg",
+   "headline": "GraphQL, você pede só o que precisa",
+   "kicker": "SWE · APIS",
+   "published": "2019-01-28T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "3Blue1Brown"
+    "comp": "Código Fonte TV"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch how a density gives every single point zero probability, yet ranges still add up"
+     "cue": "Repara como o cliente escolhe os campos em vez de receber tudo que a rota devolve"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "3Blue1Brown",
+    "author": "Código Fonte TV",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -35,42 +35,42 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: 3Blue1Brown (watch page read this run; oEmbed blocked)",
-    "url": "https://www.youtube.com/watch?v=ZA4JkHKZM50"
+    "provider": "YouTube channel: Código Fonte TV (watch page read this run; oEmbed blocked)",
+    "url": "https://www.youtube.com/watch?v=xbLpIhCsIdg"
    },
    "follow": {
     "type": "try",
-    "drill": "dm-calibration"
+    "drill": "d-24"
    }
   },
   {
-   "id": "y-prime-rust-100",
-   "yt": "APfS3vgV9pU",
-   "lang": "en",
+   "id": "y-cftv-webpack",
+   "yt": "PcWOAYbTc9Y",
+   "lang": "pt",
    "kind": "swe",
    "topic": "SWE",
-   "publisher": "The PrimeTime",
-   "url": "https://www.youtube.com/watch?v=APfS3vgV9pU",
-   "headline": "100 Seconds of Rust, reacted",
-   "kicker": "SWE · REACTS",
-   "published": "2023-02-15T00:00:00Z",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=PcWOAYbTc9Y",
+   "headline": "webpack, o empacotador do front-end",
+   "kicker": "SWE · FRONT-END",
+   "published": "2019-03-04T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "The PrimeTime"
+    "comp": "Código Fonte TV"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch"
+     "cue": "Repara como um monte de módulo vira um bundle só pro navegador"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "The PrimeTime",
+    "author": "Código Fonte TV",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -78,47 +78,12 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube search (watch page read this run)",
-    "url": "https://www.youtube.com/watch?v=APfS3vgV9pU"
-   }
-  },
-  {
-   "id": "y-prime-bf-100",
-   "yt": "NAwAeOATEfg",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "The PrimeTime",
-   "url": "https://www.youtube.com/watch?v=NAwAeOATEfg",
-   "headline": "Brainf**k in 100 seconds, reacted",
-   "kicker": "SWE · REACTS",
-   "published": "2023-02-15T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "The PrimeTime"
+    "provider": "YouTube channel: Código Fonte TV (watch page read this run; oEmbed blocked)",
+    "url": "https://www.youtube.com/watch?v=PcWOAYbTc9Y"
    },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "Watch"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "The PrimeTime",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube search (watch page read this run)",
-    "url": "https://www.youtube.com/watch?v=NAwAeOATEfg"
+   "follow": {
+    "type": "try",
+    "drill": "d-29"
    }
   }
  ],
