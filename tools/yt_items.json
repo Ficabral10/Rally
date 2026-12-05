@@ -1,5 +1,95 @@
 [
  {
+  "id": "y-sq-boot-pvalues",
+  "type": "yt",
+  "yt": "N4ZQQqyIf6k",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=N4ZQQqyIf6k",
+  "headline": "Bootstrapping a p-value when the textbook test doesn't fit",
+  "kicker": "MLE · STATS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch the resampled means pile up, then see where the real one lands"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
+   "url": "https://www.youtube.com/watch?v=N4ZQQqyIf6k"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-online-offline"
+  },
+  "addedAt": "2026-12-05T09:49:28Z"
+ },
+ {
+  "id": "y-sq-phacking",
+  "type": "yt",
+  "yt": "HDCOUXE3HMM",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=HDCOUXE3HMM",
+  "headline": "p-hacking: how you fool yourself with stats, and how not to",
+  "kicker": "MLE · STATS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Notice how many tests it takes before a fake result looks real"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
+   "url": "https://www.youtube.com/watch?v=HDCOUXE3HMM"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-train-score"
+  },
+  "addedAt": "2026-12-05T09:49:28Z"
+ },
+ {
   "id": "y-cftv-lambda",
   "yt": "lEo4bN-2ysQ",
   "lang": "pt",
