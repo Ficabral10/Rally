@@ -1,5 +1,230 @@
 [
  {
+  "id": "y-cftv-rust",
+  "yt": "gA-hmH83XHc",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=gA-hmH83XHc",
+  "headline": "Rust, a linguagem mais amada pelos devs",
+  "kicker": "SWE · LINGUAGENS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Assista",
+    "start": 0,
+    "end": null,
+    "cue": "Preste atenção em como Rust evita erro de memória sem garbage collector"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
+   "url": "https://www.youtube.com/watch?v=gA-hmH83XHc"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-24"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-05T01:41:55Z"
+ },
+ {
+  "id": "y-cftv-deploy",
+  "yt": "gJw7l2JKpuQ",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=gJw7l2JKpuQ",
+  "headline": "Deploy, o código saindo da sua máquina",
+  "kicker": "SWE · DEVOPS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Assista",
+    "start": 0,
+    "end": null,
+    "cue": "Veja o que muda entre rodar local e colocar no ar pra todo mundo"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
+   "url": "https://www.youtube.com/watch?v=gJw7l2JKpuQ"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-boundary-test"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-05T01:41:55Z"
+ },
+ {
+  "id": "y-sq-cnn",
+  "yt": "HGwBXDKFk9I",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=HGwBXDKFk9I",
+  "headline": "CNNs for image classification, filter by filter",
+  "kicker": "MLE · DEEP LEARNING",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch a small filter slide over the image and become a feature map"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
+   "url": "https://www.youtube.com/watch?v=HGwBXDKFk9I"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-leak-patient"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-05T01:41:55Z"
+ },
+ {
+  "id": "y-sq-umap",
+  "yt": "eN0wFzBA4Sc",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=eN0wFzBA4Sc",
+  "headline": "UMAP, the main ideas",
+  "kicker": "MLE · CLASSIC ML",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch the neighbor scores pull similar points into clusters"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
+   "url": "https://www.youtube.com/watch?v=eN0wFzBA4Sc"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-knn-cost"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-05T01:41:55Z"
+ },
+ {
+  "id": "y-sq-bootstrap",
+  "yt": "Xz0x-8-cgaQ",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ",
+  "headline": "Bootstrapping, the main ideas",
+  "kicker": "MLE · STATS",
+  "published": "2024-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch one small sample turn into thousands of resamples, then read the spread"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
+   "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-train-score"
+  },
+  "type": "yt",
+  "addedAt": "2026-12-05T01:41:55Z"
+ },
+ {
   "id": "y-sq-pca-steps",
   "yt": "FgakZw6K1QQ",
   "lang": "en",
