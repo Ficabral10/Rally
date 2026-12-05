@@ -1,219 +1,98 @@
 {
  "clips": [
   {
-   "id": "y-sq-bootstrap",
-   "yt": "Xz0x-8-cgaQ",
+   "id": "y-mls-clb-mia-g2",
+   "yt": "XCIFxOf4Pno",
+   "lang": "en",
+   "kind": "sports",
+   "topic": "Sports",
+   "publisher": "Major League Soccer",
+   "url": "https://www.youtube.com/watch?v=XCIFxOf4Pno",
+   "headline": "Santi Rodríguez wins it at the death and Columbus sweep Messi's Miami out",
+   "headlineSafe": "Columbus Crew vs. Inter Miami CF, Round One Game 2 highlights",
+   "kicker": "MLS · CUP PLAYOFFS",
+   "published": "2026-11-27T00:00:00Z",
+   "spoiler": true,
+   "match": {"home": "Columbus Crew", "away": "Inter Miami CF", "comp": "MLS Cup Playoffs", "date": "Nov 27, 2026"},
+   "moments": [
+    {"label": "Rodríguez · stoppage-time winner", "minute": "92'", "start": 0, "end": null,
+     "cue": "Hang on for the last minutes. Santi Rodríguez scores in the 92nd for a 1-0 win, and after the 3-0 in Miami that's a 2-0 series sweep"}
+   ],
+   "sources": [{"name": "MLSsoccer.com", "url": "https://www.mlssoccer.com/playoffs/2026/news/columbus-oust-miami-cincinnati-eliminate-nashville-son-keeps-lafc-alive"}],
+   "verify": {"embeddable": "allowlisted", "author": "Major League Soccer", "timestamps": "whole-video"},
+   "playback": {"provider": "YouTube", "method": "IFrame API"},
+   "discovery": {"provider": "Web search (youtube.com listing, Major League Soccer channel)", "url": "https://www.youtube.com/watch?v=XCIFxOf4Pno"},
+   "type": "yt",
+   "follow": {"type": "match"}
+  },
+  {
+   "id": "y-mls-phi-ne-g2",
+   "yt": "SEedAmiWXW0",
+   "lang": "en",
+   "kind": "sports",
+   "topic": "Sports",
+   "publisher": "Major League Soccer",
+   "url": "https://www.youtube.com/watch?v=SEedAmiWXW0",
+   "headline": "Iloski's late penalty saves the Union and forces a Game 3 with New England",
+   "headlineSafe": "Philadelphia Union vs. New England Revolution, Round One Game 2 highlights",
+   "kicker": "MLS · CUP PLAYOFFS",
+   "published": "2026-11-28T00:00:00Z",
+   "spoiler": true,
+   "match": {"home": "Philadelphia Union", "away": "New England Revolution", "comp": "MLS Cup Playoffs", "date": "Nov 28, 2026", "venue": "Subaru Park"},
+   "moments": [
+    {"label": "Iloski · late penalty", "minute": "86'", "start": 0, "end": null,
+     "cue": "Wait for the 86th minute. Milan Iloski converts from the spot, 1-0 Union, and the series goes to a Game 3"}
+   ],
+   "sources": [{"name": "MLSsoccer.com", "url": "https://www.mlssoccer.com/playoffs/2026/news/columbus-oust-miami-cincinnati-eliminate-nashville-son-keeps-lafc-alive"}],
+   "verify": {"embeddable": "allowlisted", "author": "Major League Soccer", "timestamps": "whole-video"},
+   "playback": {"provider": "YouTube", "method": "IFrame API"},
+   "discovery": {"provider": "Web search (youtube.com listing, Major League Soccer channel)", "url": "https://www.youtube.com/watch?v=SEedAmiWXW0"},
+   "type": "yt",
+   "follow": {"type": "match"}
+  },
+  {
+   "id": "y-sq-mle",
+   "yt": "XepXtl9YKwc",
    "lang": "en",
    "kind": "mle",
    "topic": "MLE",
    "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ",
-   "headline": "Bootstrapping, the main ideas",
+   "url": "https://www.youtube.com/watch?v=XepXtl9YKwc",
+   "headline": "Maximum likelihood, clearly explained",
    "kicker": "MLE · STATS",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
-   "match": {
-    "comp": "StatQuest with Josh Starmer"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "Watch one small sample turn into thousands of resamples, then read the spread"
-    }
-   ],
+   "match": {"comp": "StatQuest with Josh Starmer"},
+   "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "Watch the curve slide along the data until the likelihood peaks"}],
    "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
-    "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-train-score"
-   }
+   "verify": {"embeddable": "allowlisted", "author": "StatQuest with Josh Starmer", "timestamps": "whole-video"},
+   "playback": {"provider": "YouTube", "method": "IFrame API"},
+   "discovery": {"provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)", "url": "https://www.youtube.com/watch?v=XepXtl9YKwc"},
+   "type": "yt",
+   "follow": {"type": "try", "drill": "dm-calibration"}
   },
   {
-   "id": "y-sq-umap",
-   "yt": "eN0wFzBA4Sc",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=eN0wFzBA4Sc",
-   "headline": "UMAP, the main ideas",
-   "kicker": "MLE · CLASSIC ML",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "StatQuest with Josh Starmer"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "Watch the neighbor scores pull similar points into clusters"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
-    "url": "https://www.youtube.com/watch?v=eN0wFzBA4Sc"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-knn-cost"
-   }
-  },
-  {
-   "id": "y-sq-cnn",
-   "yt": "HGwBXDKFk9I",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=HGwBXDKFk9I",
-   "headline": "CNNs for image classification, filter by filter",
-   "kicker": "MLE · DEEP LEARNING",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "StatQuest with Josh Starmer"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "Watch a small filter slide over the image and become a feature map"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)",
-    "url": "https://www.youtube.com/watch?v=HGwBXDKFk9I"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dx-leak-patient"
-   }
-  },
-  {
-   "id": "y-cftv-deploy",
-   "yt": "gJw7l2JKpuQ",
+   "id": "y-cftv-lambda",
+   "yt": "lEo4bN-2ysQ",
    "lang": "pt",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=gJw7l2JKpuQ",
-   "headline": "Deploy, o código saindo da sua máquina",
-   "kicker": "SWE · DEVOPS",
-   "published": "2024-01-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Código Fonte TV"
-   },
-   "moments": [
-    {
-     "label": "Assista",
-     "start": 0,
-     "end": null,
-     "cue": "Veja o que muda entre rodar local e colocar no ar pra todo mundo"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
-    "url": "https://www.youtube.com/watch?v=gJw7l2JKpuQ"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dx-boundary-test"
-   }
-  },
-  {
-   "id": "y-cftv-rust",
-   "yt": "gA-hmH83XHc",
-   "lang": "pt",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=gA-hmH83XHc",
-   "headline": "Rust, a linguagem mais amada pelos devs",
+   "url": "https://www.youtube.com/watch?v=lEo4bN-2ysQ",
+   "headline": "Funções anônimas, a função que nem precisa de nome",
    "kicker": "SWE · LINGUAGENS",
    "published": "2024-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
-   "match": {
-    "comp": "Código Fonte TV"
-   },
-   "moments": [
-    {
-     "label": "Assista",
-     "start": 0,
-     "end": null,
-     "cue": "Preste atenção em como Rust evita erro de memória sem garbage collector"
-    }
-   ],
+   "match": {"comp": "Código Fonte TV"},
+   "moments": [{"label": "Assistir", "start": 0, "end": null, "cue": "Repara quando a lambda vira argumento de outra função"}],
    "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Código Fonte TV (series 'Dicionário do Programador', web search listing)",
-    "url": "https://www.youtube.com/watch?v=gA-hmH83XHc"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-24"
-   }
+   "verify": {"embeddable": "allowlisted", "author": "Código Fonte TV", "timestamps": "whole-video"},
+   "playback": {"provider": "YouTube", "method": "IFrame API"},
+   "discovery": {"provider": "YouTube channel: Código Fonte TV (web search listing)", "url": "https://www.youtube.com/watch?v=lEo4bN-2ysQ"},
+   "type": "yt",
+   "follow": {"type": "try", "drill": "d-12"}
   }
  ],
  "stories": []
