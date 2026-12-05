@@ -1,43 +1,139 @@
 {
  "clips": [
   {
-   "id": "y-3b1b-convolution", "type": "yt", "yt": "IaSGqQa5O-M", "lang": "en", "kind": "mle", "topic": "MLE",
-   "publisher": "3Blue1Brown", "url": "https://www.youtube.com/watch?v=IaSGqQa5O-M",
-   "headline": "Convolutions, the sliding trick behind blurs and CNNs",
-   "kicker": "MLE · MATH", "published": "2024-01-01T00:00:00Z", "evergreen": true, "spoiler": false,
-   "match": {"comp": "3Blue1Brown"},
-   "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "Watch one list slide across the other and get summed at every stop"}],
+   "id": "y-sq-simplex-math",
+   "type": "yt",
+   "yt": "lgD9lNB9Ums",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=lgD9lNB9Ums",
+   "headline": "The simplex algorithm, the math under the hood",
+   "kicker": "MLE · OPTIMIZATION",
+   "published": "2026-07-13T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest with Josh Starmer"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch how each pivot walks to a better corner until none is left"
+    }
+   ],
    "sources": [],
-   "verify": {"embeddable": "allowlisted", "author": "3Blue1Brown", "timestamps": "whole-video"},
-   "playback": {"provider": "YouTube", "method": "IFrame API"},
-   "discovery": {"provider": "YouTube channel: 3Blue1Brown (web search listing)", "url": "https://www.youtube.com/watch?v=IaSGqQa5O-M"},
-   "follow": {"type": "try", "drill": "dv-window-max"}
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "duration": 1598,
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "vidIQ listing of the @statquest channel; duration from vidIQ",
+    "url": "https://www.youtube.com/watch?v=lgD9lNB9Ums"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dx-rerank-latency"
+   }
   },
   {
-   "id": "y-sq-phacking", "type": "yt", "yt": "HDCOUXE3HMM", "lang": "en", "kind": "mle", "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer", "url": "https://www.youtube.com/watch?v=HDCOUXE3HMM",
-   "headline": "p-hacking: how you fool yourself with stats, and how not to",
-   "kicker": "MLE · STATS", "published": "2024-01-01T00:00:00Z", "evergreen": true, "spoiler": false,
-   "match": {"comp": "StatQuest with Josh Starmer"},
-   "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "Notice how many tests it takes before a fake result looks real"}],
+   "id": "y-sq-naive-bayes-code",
+   "type": "yt",
+   "yt": "u_9OA3WRHgo",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=u_9OA3WRHgo",
+   "headline": "Naive Bayes, concepts and code",
+   "kicker": "MLE · CLASSIFIERS",
+   "published": "2026-09-29T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest with Josh Starmer"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Notice how a rare class still wins when its likelihoods stack up"
+    }
+   ],
    "sources": [],
-   "verify": {"embeddable": "allowlisted", "author": "StatQuest with Josh Starmer", "timestamps": "whole-video"},
-   "playback": {"provider": "YouTube", "method": "IFrame API"},
-   "discovery": {"provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)", "url": "https://www.youtube.com/watch?v=HDCOUXE3HMM"},
-   "follow": {"type": "try", "drill": "dm-train-score"}
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "duration": 4520,
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "vidIQ listing of the @statquest channel; duration from vidIQ",
+    "url": "https://www.youtube.com/watch?v=u_9OA3WRHgo"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dx-rare-screen"
+   }
   },
   {
-   "id": "y-sq-boot-pvalues", "type": "yt", "yt": "N4ZQQqyIf6k", "lang": "en", "kind": "mle", "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer", "url": "https://www.youtube.com/watch?v=N4ZQQqyIf6k",
-   "headline": "Bootstrapping a p-value when the textbook test doesn't fit",
-   "kicker": "MLE · STATS", "published": "2024-01-01T00:00:00Z", "evergreen": true, "spoiler": false,
-   "match": {"comp": "StatQuest with Josh Starmer"},
-   "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "Watch the resampled means pile up, then see where the real one lands"}],
+   "id": "y-sq-pca-code",
+   "type": "yt",
+   "yt": "euwIxfkAJMU",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "StatQuest with Josh Starmer",
+   "url": "https://www.youtube.com/watch?v=euwIxfkAJMU",
+   "headline": "PCA, concepts and code",
+   "kicker": "MLE · DIMENSIONALITY",
+   "published": "2026-11-18T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "StatQuest with Josh Starmer"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch how the first component lines up with the biggest spread in the data"
+    }
+   ],
    "sources": [],
-   "verify": {"embeddable": "allowlisted", "author": "StatQuest with Josh Starmer", "timestamps": "whole-video"},
-   "playback": {"provider": "YouTube", "method": "IFrame API"},
-   "discovery": {"provider": "YouTube channel: StatQuest with Josh Starmer (web search listing)", "url": "https://www.youtube.com/watch?v=N4ZQQqyIf6k"},
-   "follow": {"type": "try", "drill": "dm-online-offline"}
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "StatQuest with Josh Starmer",
+    "duration": 3335,
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "vidIQ listing of the @statquest channel; duration from vidIQ",
+    "url": "https://www.youtube.com/watch?v=euwIxfkAJMU"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-leak-scaler"
+   }
   }
  ],
  "stories": []
