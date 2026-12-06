@@ -1,1 +1,85 @@
-{"clips": [], "stories": []}
+{
+ "clips": [
+  {
+   "id": "y-goog-astra",
+   "type": "yt",
+   "yt": "nXVvvRhiGjI",
+   "lang": "en",
+   "kind": "tech",
+   "topic": "Tech",
+   "publisher": "Google",
+   "url": "https://www.youtube.com/watch?v=nXVvvRhiGjI",
+   "headline": "Project Astra: Google's take on an AI assistant",
+   "kicker": "TECH \u00b7 AI",
+   "published": "2024-05-14T00:00:00Z",
+   "evergreen": false,
+   "spoiler": false,
+   "match": {
+    "comp": "Google"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Whole video"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Google",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search",
+    "url": "https://www.youtube.com/watch?v=nXVvvRhiGjI"
+   }
+  },
+  {
+   "id": "y-goog-gemini-problems",
+   "type": "yt",
+   "yt": "LvGmVmHv69s",
+   "lang": "en",
+   "kind": "tech",
+   "topic": "Tech",
+   "publisher": "Google",
+   "url": "https://www.youtube.com/watch?v=LvGmVmHv69s",
+   "headline": "Gemini working through a hard problem",
+   "kicker": "TECH \u00b7 AI",
+   "published": "2023-12-06T00:00:00Z",
+   "evergreen": false,
+   "spoiler": false,
+   "match": {
+    "comp": "Google"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Whole video"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Google",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search",
+    "url": "https://www.youtube.com/watch?v=LvGmVmHv69s"
+   }
+  }
+ ],
+ "stories": []
+}

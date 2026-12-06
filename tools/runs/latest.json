@@ -1,12 +1,23 @@
 {
- "at": "2026-12-05T21:46:52Z",
- "found": 0,
+ "at": "2026-12-06T01:46:40Z",
+ "found": 2,
  "clipsAdded": [],
  "storiesAdded": [],
- "dropped": [],
- "expired": 1,
+ "dropped": [
+  {
+   "id": "y-goog-astra",
+   "headline": "Project Astra: Google's take on an AI assistant",
+   "why": "publisher 'Google' isn't on the official list (likely a reupload)"
+  },
+  {
+   "id": "y-goog-gemini-problems",
+   "headline": "Gemini working through a hard problem",
+   "why": "publisher 'Google' isn't on the official list (likely a reupload)"
+  }
+ ],
+ "expired": 0,
  "inventory": 363,
  "inline": 363,
  "portuguese": 59,
- "build": "run-1205-2146-363"
+ "build": "run-1206-0146-363"
 }
