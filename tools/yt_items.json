@@ -1,5 +1,46 @@
 [
  {
+  "id": "y-cftv-claude-pesquisa",
+  "type": "yt",
+  "yt": "lawKr4FX_8c",
+  "lang": "pt",
+  "kind": "tech",
+  "topic": "Tech",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=lawKr4FX_8c",
+  "headline": "O Claude Code refez o front da pesquisa salarial do Código Fonte",
+  "kicker": "TECH · IA",
+  "published": "2026-07-21T00:00:00Z",
+  "evergreen": false,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Assistir",
+    "start": 0,
+    "end": null,
+    "cue": "Veja o que mudou no front da pesquisa depois que eles colocaram o Claude Code pra trabalhar"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing) + stored watch page metadata (channel Código Fonte TV)",
+   "url": "https://www.youtube.com/watch?v=lawKr4FX_8c"
+  },
+  "addedAt": "2026-12-06T05:43:30Z"
+ },
+ {
   "id": "y-sq-pca-code",
   "type": "yt",
   "yt": "euwIxfkAJMU",

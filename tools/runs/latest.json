@@ -1,23 +1,14 @@
 {
- "at": "2026-12-06T01:46:40Z",
- "found": 2,
- "clipsAdded": [],
- "storiesAdded": [],
- "dropped": [
-  {
-   "id": "y-goog-astra",
-   "headline": "Project Astra: Google's take on an AI assistant",
-   "why": "publisher 'Google' isn't on the official list (likely a reupload)"
-  },
-  {
-   "id": "y-goog-gemini-problems",
-   "headline": "Gemini working through a hard problem",
-   "why": "publisher 'Google' isn't on the official list (likely a reupload)"
-  }
+ "at": "2026-12-06T05:43:30Z",
+ "found": 1,
+ "clipsAdded": [
+  "y-cftv-claude-pesquisa"
  ],
+ "storiesAdded": [],
+ "dropped": [],
  "expired": 0,
- "inventory": 363,
- "inline": 363,
- "portuguese": 59,
- "build": "run-1206-0146-363"
+ "inventory": 364,
+ "inline": 364,
+ "portuguese": 60,
+ "build": "run-1206-0543-364"
 }
