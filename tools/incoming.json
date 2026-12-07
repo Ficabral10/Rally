@@ -1,1 +1,22 @@
-{"clips": [], "stories": []}
+{"clips": [{
+ "id": "y-sq-linear-ttest-anova",
+ "type": "yt",
+ "yt": "R7xd624pR1A",
+ "lang": "en",
+ "kind": "mle",
+ "topic": "MLE",
+ "publisher": "StatQuest with Josh Starmer",
+ "url": "https://www.youtube.com/watch?v=R7xd624pR1A",
+ "headline": "t tests and ANOVA are just linear models, clearly explained",
+ "kicker": "MLE · STATS",
+ "published": "2022-11-18T00:00:00Z",
+ "evergreen": true,
+ "spoiler": false,
+ "match": {"comp": "StatQuest"},
+ "follow": {"type": "try", "drill": "dm-baseline"},
+ "moments": [{"label": "Watch", "start": 0, "end": null, "cue": "See how a plain linear model does the work of a t test and ANOVA"}],
+ "sources": [],
+ "verify": {"embeddable": "allowlisted", "author": "StatQuest with Josh Starmer", "timestamps": "whole-video"},
+ "playback": {"provider": "YouTube", "method": "IFrame API"},
+ "discovery": {"provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)", "url": "https://www.youtube.com/watch?v=R7xd624pR1A"}
+}], "stories": []}

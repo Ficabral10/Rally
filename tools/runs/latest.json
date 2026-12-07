@@ -1,12 +1,14 @@
 {
- "at": "2026-12-07T09:46:55Z",
- "found": 0,
- "clipsAdded": [],
+ "at": "2026-12-07T13:42:41Z",
+ "found": 1,
+ "clipsAdded": [
+  "y-sq-linear-ttest-anova"
+ ],
  "storiesAdded": [],
  "dropped": [],
  "expired": 0,
- "inventory": 361,
- "inline": 361,
+ "inventory": 362,
+ "inline": 362,
  "portuguese": 60,
- "build": "run-1207-0946-361"
+ "build": "run-1207-1342-362"
 }
