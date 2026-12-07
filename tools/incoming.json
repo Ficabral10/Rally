@@ -1,38 +1,34 @@
 {
  "clips": [
   {
-   "id": "y-sq-dbscan",
+   "id": "y-cf-turing",
    "type": "yt",
-   "yt": "RDZUdRSDOok",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=RDZUdRSDOok",
-   "headline": "DBSCAN finds clusters k-means can't, and flags the outliers",
-   "kicker": "MLE · CLUSTERING",
-   "published": "2022-01-10T00:00:00Z",
+   "yt": "t1BwXch_DDo",
+   "lang": "pt",
+   "kind": "tech",
+   "topic": "Tech",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=t1BwXch_DDo",
+   "headline": "Teste de Turing: dá pra saber se uma máquina pensa?",
+   "kicker": "TECH · IA",
+   "published": "2019-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "StatQuest"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-cosine"
+    "comp": "Código Fonte TV"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Watch how core points grow a cluster and leave the noise out"
+     "cue": "Veja como o jogo da imitação virou o teste mais famoso da IA"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
+    "author": "Código Fonte TV",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -40,43 +36,39 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)",
-    "url": "https://www.youtube.com/watch?v=RDZUdRSDOok"
+    "provider": "Web search (youtube.com listing, Dicionário do Programador series); oEmbed blocked in this run",
+    "url": "https://www.youtube.com/watch?v=t1BwXch_DDo"
    }
   },
   {
-   "id": "y-sq-sd-vs-se",
+   "id": "y-cf-kiss",
    "type": "yt",
-   "yt": "A82brFpdr9g",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=A82brFpdr9g",
-   "headline": "Standard deviation vs standard error, finally untangled",
-   "kicker": "MLE · STATS",
-   "published": "2017-03-20T00:00:00Z",
+   "yt": "HmBG-1cdHUw",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=HmBG-1cdHUw",
+   "headline": "KISS: o código mais simples que resolve",
+   "kicker": "SWE · PRINCÍPIOS",
+   "published": "2021-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "StatQuest"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-online-offline"
+    "comp": "Código Fonte TV"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
      "end": null,
-     "cue": "Notice which one shrinks as you collect more data"
+     "cue": "Repara quando a solução esperta vira dívida pra quem lê depois"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
+    "author": "Código Fonte TV",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -84,96 +76,100 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)",
-    "url": "https://www.youtube.com/watch?v=A82brFpdr9g"
+    "provider": "Web search (youtube.com listing, Dicionário do Programador series); oEmbed blocked in this run",
+    "url": "https://www.youtube.com/watch?v=HmBG-1cdHUw"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "d-25"
    }
   },
   {
-   "id": "y-sq-sample-size",
+   "id": "y-cf-cqrs",
    "type": "yt",
-   "yt": "67zCIqdeXpo",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=67zCIqdeXpo",
-   "headline": "Sample size, and why 100 correlated rows aren't 100 rows",
-   "kicker": "MLE · STATS",
-   "published": "2017-10-23T00:00:00Z",
+   "yt": "cw0oVKCK4iU",
+   "lang": "pt",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Código Fonte TV",
+   "url": "https://www.youtube.com/watch?v=cw0oVKCK4iU",
+   "headline": "CQRS em 10 minutos: leitura e escrita em caminhos separados",
+   "kicker": "SWE · ARQUITETURA",
+   "published": "2021-01-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "StatQuest"
+    "comp": "Código Fonte TV"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Veja por que separar comando e consulta ajuda a escalar a leitura"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Código Fonte TV",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search (youtube.com listing, Dicionário do Programador series); oEmbed blocked in this run",
+    "url": "https://www.youtube.com/watch?v=cw0oVKCK4iU"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "ds-having"
+   }
+  },
+  {
+   "id": "y-3b1b-clt",
+   "type": "yt",
+   "yt": "zeJD6dqJ5lo",
+   "lang": "en",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=zeJD6dqJ5lo",
+   "headline": "Why sums of random things keep turning into a bell curve",
+   "kicker": "MLE · PROBABILITY",
+   "published": "2023-03-14T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "3Blue1Brown"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": null,
+     "cue": "Watch dice sums pile up into the normal distribution"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "3Blue1Brown",
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "Web search (youtube.com listing, 3Blue1Brown 'But what is' series); oEmbed blocked in this run",
+    "url": "https://www.youtube.com/watch?v=zeJD6dqJ5lo"
    },
    "follow": {
     "type": "try",
     "drill": "dx-rare-screen"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "Watch the effective sample size drop when samples are correlated"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)",
-    "url": "https://www.youtube.com/watch?v=67zCIqdeXpo"
-   }
-  },
-  {
-   "id": "y-sq-lowess",
-   "type": "yt",
-   "yt": "Vf7oJ6z2LCc",
-   "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=Vf7oJ6z2LCc",
-   "headline": "Lowess and loess: drawing a trend line without picking a formula",
-   "kicker": "MLE · STATS",
-   "published": "2017-06-05T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "StatQuest"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-time-split"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "See how each point gets its own little weighted fit"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)",
-    "url": "https://www.youtube.com/watch?v=Vf7oJ6z2LCc"
    }
   }
  ],
