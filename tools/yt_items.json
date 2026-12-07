@@ -1,5 +1,185 @@
 [
  {
+  "id": "y-sq-lowess",
+  "type": "yt",
+  "yt": "Vf7oJ6z2LCc",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=Vf7oJ6z2LCc",
+  "headline": "Lowess and loess: drawing a trend line without picking a formula",
+  "kicker": "MLE · STATS",
+  "published": "2017-06-05T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-time-split"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "See how each point gets its own little weighted fit"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)",
+   "url": "https://www.youtube.com/watch?v=Vf7oJ6z2LCc"
+  },
+  "addedAt": "2026-12-07T17:42:08Z"
+ },
+ {
+  "id": "y-sq-sample-size",
+  "type": "yt",
+  "yt": "67zCIqdeXpo",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=67zCIqdeXpo",
+  "headline": "Sample size, and why 100 correlated rows aren't 100 rows",
+  "kicker": "MLE · STATS",
+  "published": "2017-10-23T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-rare-screen"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch the effective sample size drop when samples are correlated"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)",
+   "url": "https://www.youtube.com/watch?v=67zCIqdeXpo"
+  },
+  "addedAt": "2026-12-07T17:42:08Z"
+ },
+ {
+  "id": "y-sq-sd-vs-se",
+  "type": "yt",
+  "yt": "A82brFpdr9g",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=A82brFpdr9g",
+  "headline": "Standard deviation vs standard error, finally untangled",
+  "kicker": "MLE · STATS",
+  "published": "2017-03-20T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-online-offline"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Notice which one shrinks as you collect more data"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)",
+   "url": "https://www.youtube.com/watch?v=A82brFpdr9g"
+  },
+  "addedAt": "2026-12-07T17:42:08Z"
+ },
+ {
+  "id": "y-sq-dbscan",
+  "type": "yt",
+  "yt": "RDZUdRSDOok",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=RDZUdRSDOok",
+  "headline": "DBSCAN finds clusters k-means can't, and flags the outliers",
+  "kicker": "MLE · CLUSTERING",
+  "published": "2022-01-10T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-cosine"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch how core points grow a cluster and leave the noise out"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing) + watch page metadata (channel StatQuest with Josh Starmer)",
+   "url": "https://www.youtube.com/watch?v=RDZUdRSDOok"
+  },
+  "addedAt": "2026-12-07T17:42:08Z"
+ },
+ {
   "id": "y-sq-linear-ttest-anova",
   "type": "yt",
   "yt": "R7xd624pR1A",
