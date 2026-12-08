@@ -1,5 +1,189 @@
 [
  {
+  "id": "y-fs-monorepos",
+  "type": "yt",
+  "yt": "9iU_IE6vnJ8",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=9iU_IE6vnJ8",
+  "headline": "Monorepos: Turborepo vs Nx",
+  "kicker": "SWE · TOOLS",
+  "published": "2021-12-13T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 547,
+    "cue": "Watch how the two tools split up a big codebase"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 547
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/2021 listing (ID from thumbnail, title, duration); oEmbed unreachable in this run)",
+   "url": "https://www.youtube.com/watch?v=9iU_IE6vnJ8"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-boundary-test"
+  },
+  "addedAt": "2026-12-08T21:42:53Z"
+ },
+ {
+  "id": "y-fs-node-deploy",
+  "type": "yt",
+  "yt": "uEVmD6n8Il0",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=uEVmD6n8Il0",
+  "headline": "7 ways to deploy a Node.js app",
+  "kicker": "SWE · DEPLOY",
+  "published": "2021-07-26T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 554,
+    "cue": "Watch how each option trades control for convenience"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 554
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/2021 listing (ID from thumbnail, title, duration); oEmbed unreachable in this run)",
+   "url": "https://www.youtube.com/watch?v=uEVmD6n8Il0"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-19"
+  },
+  "addedAt": "2026-12-08T21:42:53Z"
+ },
+ {
+  "id": "y-fs-devtools-tips",
+  "type": "yt",
+  "yt": "TcTSqhpm80Y",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=TcTSqhpm80Y",
+  "headline": "21+ browser dev tools tips",
+  "kicker": "SWE · WEB",
+  "published": "2021-07-12T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 566,
+    "cue": "Watch for the debugging tricks beyond console.log"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 566
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/2021 listing (ID from thumbnail, title, duration); oEmbed unreachable in this run)",
+   "url": "https://www.youtube.com/watch?v=TcTSqhpm80Y"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-24"
+  },
+  "addedAt": "2026-12-08T21:42:53Z"
+ },
+ {
+  "id": "y-fs-git-advanced",
+  "type": "yt",
+  "yt": "ecK3EnyGD8o",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=ecK3EnyGD8o",
+  "headline": "13 advanced Git techniques",
+  "kicker": "SWE · TOOLS",
+  "published": "2021-09-07T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 486,
+    "cue": "Watch for the Git shortcuts you'd actually use"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video",
+   "duration": 486
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/2021 listing (ID from thumbnail, title, duration); oEmbed unreachable in this run)",
+   "url": "https://www.youtube.com/watch?v=ecK3EnyGD8o"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-6"
+  },
+  "addedAt": "2026-12-08T21:42:53Z"
+ },
+ {
   "id": "y-fs-pwa",
   "type": "yt",
   "yt": "sFsRylCQblw",

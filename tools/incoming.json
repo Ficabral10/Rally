@@ -1,152 +1,17 @@
 {
  "clips": [
   {
-   "id": "y-fs-expo",
+   "id": "y-fs-git-advanced",
    "type": "yt",
-   "yt": "vFW_TxKLyrE",
+   "yt": "ecK3EnyGD8o",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=vFW_TxKLyrE",
-   "headline": "Expo in 100 seconds",
-   "kicker": "SWE · MOBILE",
-   "published": "2024-02-22T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 159,
-     "cue": "Watch one codebase land on iOS and Android"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 159
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/page/4, ID from thumbnail); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=vFW_TxKLyrE"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dx-boundary-test"
-   }
-  },
-  {
-   "id": "y-fs-pascal",
-   "type": "yt",
-   "yt": "K9mzg8ueiYA",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=K9mzg8ueiYA",
-   "headline": "Pascal in 100 seconds",
-   "kicker": "SWE · LANGUAGES",
-   "published": "2024-01-04T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 162,
-     "cue": "Watch how strict typing shaped a teaching language"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 162
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/page/4, ID from thumbnail); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=K9mzg8ueiYA"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-26"
-   }
-  },
-  {
-   "id": "y-fs-weird-algos",
-   "type": "yt",
-   "yt": "SmyPTnlqhlk",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=SmyPTnlqhlk",
-   "headline": "10 weird algorithms worth knowing",
-   "kicker": "SWE · ALGORITHMS",
-   "published": "2023-12-21T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 545,
-     "cue": "Watch for the trick each one pulls"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "timestamps": "whole-video",
-    "duration": 545
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/page/4, ID from thumbnail); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=SmyPTnlqhlk"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-4"
-   }
-  },
-  {
-   "id": "y-fs-docker-100",
-   "type": "yt",
-   "yt": "rIrNIzy6U_g",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=rIrNIzy6U_g",
-   "headline": "100+ Docker concepts you actually need",
+   "url": "https://www.youtube.com/watch?v=ecK3EnyGD8o",
+   "headline": "13 advanced Git techniques",
    "kicker": "SWE · TOOLS",
-   "published": "2024-03-12T00:00:00Z",
+   "published": "2021-09-07T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -156,8 +21,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 508,
-     "cue": "Watch images, layers and volumes click into place"
+     "end": 486,
+     "cue": "Watch for the Git shortcuts you'd actually use"
     }
    ],
    "sources": [],
@@ -165,15 +30,105 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 508
+    "duration": 486
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/page/4, ID from thumbnail); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=rIrNIzy6U_g"
+    "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/2021 listing (ID from thumbnail, title, duration); oEmbed unreachable in this run)",
+    "url": "https://www.youtube.com/watch?v=ecK3EnyGD8o"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "d-6"
+   }
+  },
+  {
+   "id": "y-fs-devtools-tips",
+   "type": "yt",
+   "yt": "TcTSqhpm80Y",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=TcTSqhpm80Y",
+   "headline": "21+ browser dev tools tips",
+   "kicker": "SWE · WEB",
+   "published": "2021-07-12T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 566,
+     "cue": "Watch for the debugging tricks beyond console.log"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 566
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/2021 listing (ID from thumbnail, title, duration); oEmbed unreachable in this run)",
+    "url": "https://www.youtube.com/watch?v=TcTSqhpm80Y"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "d-24"
+   }
+  },
+  {
+   "id": "y-fs-node-deploy",
+   "type": "yt",
+   "yt": "uEVmD6n8Il0",
+   "lang": "en",
+   "kind": "swe",
+   "topic": "SWE",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=uEVmD6n8Il0",
+   "headline": "7 ways to deploy a Node.js app",
+   "kicker": "SWE · DEPLOY",
+   "published": "2021-07-26T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 554,
+     "cue": "Watch how each option trades control for convenience"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "timestamps": "whole-video",
+    "duration": 554
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/2021 listing (ID from thumbnail, title, duration); oEmbed unreachable in this run)",
+    "url": "https://www.youtube.com/watch?v=uEVmD6n8Il0"
    },
    "follow": {
     "type": "try",
@@ -181,17 +136,17 @@
    }
   },
   {
-   "id": "y-fs-pwa",
+   "id": "y-fs-monorepos",
    "type": "yt",
-   "yt": "sFsRylCQblw",
+   "yt": "9iU_IE6vnJ8",
    "lang": "en",
    "kind": "swe",
    "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=sFsRylCQblw",
-   "headline": "Progressive web apps in 100 seconds, then a build",
-   "kicker": "SWE · WEB",
-   "published": "2020-12-16T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=9iU_IE6vnJ8",
+   "headline": "Monorepos: Turborepo vs Nx",
+   "kicker": "SWE · TOOLS",
+   "published": "2021-12-13T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -201,8 +156,8 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 489,
-     "cue": "Watch a site turn into something you can install"
+     "end": 547,
+     "cue": "Watch how the two tools split up a big codebase"
     }
    ],
    "sources": [],
@@ -210,15 +165,15 @@
     "embeddable": "allowlisted",
     "author": "Fireship",
     "timestamps": "whole-video",
-    "duration": 489
+    "duration": 547
    },
    "playback": {
     "provider": "YouTube",
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "YouTube channel: Fireship (listing via https://rosetta.to/u/fireship/page/10, ID from thumbnail); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=sFsRylCQblw"
+    "provider": "YouTube channel: Fireship (rosetta.to/u/fireship/2021 listing (ID from thumbnail, title, duration); oEmbed unreachable in this run)",
+    "url": "https://www.youtube.com/watch?v=9iU_IE6vnJ8"
    },
    "follow": {
     "type": "try",
