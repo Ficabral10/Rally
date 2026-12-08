@@ -1,5 +1,173 @@
 [
  {
+  "id": "y-fs-faker-js",
+  "type": "yt",
+  "yt": "R6S-b_k-ZKY",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=R6S-b_k-ZKY",
+  "headline": "What happened to Faker.js, and the dark side of open source",
+  "kicker": "TECH · OPEN SOURCE",
+  "published": "2022-01-10T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 228,
+    "cue": "Watch how one maintainer broke thousands of builds on purpose"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 228,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=R6S-b_k-ZKY"
+  },
+  "addedAt": "2026-12-08T05:42:48Z"
+ },
+ {
+  "id": "y-fs-elastic-fork",
+  "type": "yt",
+  "yt": "tzq4asJegKY",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=tzq4asJegKY",
+  "headline": "Elasticsearch, AWS and the fork: how open source licenses really work",
+  "kicker": "TECH · OPEN SOURCE",
+  "published": "2021-01-25T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 513,
+    "cue": "Watch what changes when a project swaps Apache 2.0 for SSPL"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 513,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=tzq4asJegKY"
+  },
+  "addedAt": "2026-12-08T05:42:48Z"
+ },
+ {
+  "id": "y-fs-linux-distros",
+  "type": "yt",
+  "yt": "ShcR4Zfc6Dw",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=ShcR4Zfc6Dw",
+  "headline": "Why Linux has so many distros",
+  "kicker": "TECH · OPEN SOURCE",
+  "published": "2021-03-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 502,
+    "cue": "Watch how Debian, Red Hat and Slackware branch into the family tree"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 502,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=ShcR4Zfc6Dw"
+  },
+  "addedAt": "2026-12-08T05:42:48Z"
+ },
+ {
+  "id": "y-fs-bundlers",
+  "type": "yt",
+  "yt": "5IG4UmULyoA",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=5IG4UmULyoA",
+  "headline": "Webpack, Rollup, Parcel and Snowpack: what a bundler actually does",
+  "kicker": "TECH · TOOLS",
+  "published": "2020-12-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 595,
+    "cue": "Watch how a dependency graph turns into one shippable file"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 595,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=5IG4UmULyoA"
+  },
+  "addedAt": "2026-12-08T05:42:48Z"
+ },
+ {
   "id": "y-cf-scrum",
   "type": "yt",
   "yt": "3aCww_1RnL0",

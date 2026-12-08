@@ -1,17 +1,17 @@
 {
  "clips": [
   {
-   "id": "y-fs-vector-db",
+   "id": "y-fs-bundlers",
    "type": "yt",
-   "yt": "klTvEwg3oJ4",
+   "yt": "5IG4UmULyoA",
    "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
+   "kind": "tech",
+   "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=klTvEwg3oJ4",
-   "headline": "Vector databases, and why everyone suddenly wants one",
-   "kicker": "MLE · EMBEDDINGS",
-   "published": "2023-01-01T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=5IG4UmULyoA",
+   "headline": "Webpack, Rollup, Parcel and Snowpack: what a bundler actually does",
+   "kicker": "TECH · TOOLS",
+   "published": "2020-12-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -21,14 +21,15 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "Watch how a query becomes a vector and finds its nearest neighbors"
+     "end": 595,
+     "cue": "Watch how a dependency graph turns into one shippable file"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
+    "duration": 595,
     "timestamps": "whole-video"
    },
    "playback": {
@@ -36,26 +37,22 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com listing; glasp.co and rosetta.to/u/fireship pages for this ID); oEmbed blocked in this run",
-    "url": "https://www.youtube.com/watch?v=klTvEwg3oJ4"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-knn-cost"
+    "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=5IG4UmULyoA"
    }
   },
   {
-   "id": "y-fs-db-paradigms",
+   "id": "y-fs-linux-distros",
    "type": "yt",
-   "yt": "W2Z7fbCLSTw",
+   "yt": "ShcR4Zfc6Dw",
    "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
+   "kind": "tech",
+   "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=W2Z7fbCLSTw",
-   "headline": "7 database paradigms in one sitting",
-   "kicker": "SWE · DATABASES",
-   "published": "2020-01-01T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=ShcR4Zfc6Dw",
+   "headline": "Why Linux has so many distros",
+   "kicker": "TECH · OPEN SOURCE",
+   "published": "2021-03-01T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -65,14 +62,15 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "Notice which data shape each database type is built around"
+     "end": 502,
+     "cue": "Watch how Debian, Red Hat and Slackware branch into the family tree"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
+    "duration": 502,
     "timestamps": "whole-video"
    },
    "playback": {
@@ -80,43 +78,40 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com listing; fireship.io 'Seven Database Paradigms' lesson); oEmbed blocked in this run",
-    "url": "https://www.youtube.com/watch?v=W2Z7fbCLSTw"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "ds-null"
+    "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=ShcR4Zfc6Dw"
    }
   },
   {
-   "id": "y-sq-mutual-info",
+   "id": "y-fs-elastic-fork",
    "type": "yt",
-   "yt": "eJIp_mgVLwE",
+   "yt": "tzq4asJegKY",
    "lang": "en",
-   "kind": "mle",
-   "topic": "MLE",
-   "publisher": "StatQuest with Josh Starmer",
-   "url": "https://www.youtube.com/watch?v=eJIp_mgVLwE",
-   "headline": "Mutual information: how much one variable tells you about another",
-   "kicker": "MLE · FEATURES",
-   "published": "2023-01-01T00:00:00Z",
+   "kind": "tech",
+   "topic": "TECH",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=tzq4asJegKY",
+   "headline": "Elasticsearch, AWS and the fork: how open source licenses really work",
+   "kicker": "TECH · OPEN SOURCE",
+   "published": "2021-01-25T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "StatQuest with Josh Starmer"
+    "comp": "Fireship"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "Watch why it catches relationships a correlation would miss"
+     "end": 513,
+     "cue": "Watch what changes when a project swaps Apache 2.0 for SSPL"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "StatQuest with Josh Starmer",
+    "author": "Fireship",
+    "duration": 513,
     "timestamps": "whole-video"
    },
    "playback": {
@@ -124,43 +119,40 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com listing, Clearly Explained series); oEmbed blocked in this run",
-    "url": "https://www.youtube.com/watch?v=eJIp_mgVLwE"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dm-target-leak"
+    "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=tzq4asJegKY"
    }
   },
   {
-   "id": "y-cf-design-patterns",
+   "id": "y-fs-faker-js",
    "type": "yt",
-   "yt": "J-lHpiu-Twk",
-   "lang": "pt",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=J-lHpiu-Twk",
-   "headline": "Design patterns: soluções prontas pra problemas que sempre voltam",
-   "kicker": "SWE · ARQUITETURA",
-   "published": "2020-01-01T00:00:00Z",
+   "yt": "R6S-b_k-ZKY",
+   "lang": "en",
+   "kind": "tech",
+   "topic": "TECH",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=R6S-b_k-ZKY",
+   "headline": "What happened to Faker.js, and the dark side of open source",
+   "kicker": "TECH · OPEN SOURCE",
+   "published": "2022-01-10T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "Código Fonte TV"
+    "comp": "Fireship"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": null,
-     "cue": "Repara como cada padrão nasce de um problema repetido"
+     "end": 228,
+     "cue": "Watch how one maintainer broke thousands of builds on purpose"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
+    "author": "Fireship",
+    "duration": 228,
     "timestamps": "whole-video"
    },
    "playback": {
@@ -168,56 +160,8 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search (youtube.com listing, Dicionário do Programador series); oEmbed blocked in this run",
-    "url": "https://www.youtube.com/watch?v=J-lHpiu-Twk"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "d-24"
-   }
-  },
-  {
-   "id": "y-cf-scrum",
-   "type": "yt",
-   "yt": "3aCww_1RnL0",
-   "lang": "pt",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Código Fonte TV",
-   "url": "https://www.youtube.com/watch?v=3aCww_1RnL0",
-   "headline": "Scrum sem enrolação: sprints, papéis e cerimônias",
-   "kicker": "SWE · PROCESSO",
-   "published": "2020-01-01T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Código Fonte TV"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": null,
-     "cue": "Veja o que cada papel faz numa sprint"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Código Fonte TV",
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "Web search (youtube.com listing, Dicionário do Programador series); oEmbed blocked in this run",
-    "url": "https://www.youtube.com/watch?v=3aCww_1RnL0"
-   },
-   "follow": {
-    "type": "try",
-    "drill": "dx-boundary-test"
+    "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=R6S-b_k-ZKY"
    }
   }
  ],
