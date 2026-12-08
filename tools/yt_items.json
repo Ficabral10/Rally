@@ -1,5 +1,230 @@
 [
  {
+  "id": "y-cf-scrum",
+  "type": "yt",
+  "yt": "3aCww_1RnL0",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=3aCww_1RnL0",
+  "headline": "Scrum sem enrolação: sprints, papéis e cerimônias",
+  "kicker": "SWE · PROCESSO",
+  "published": "2020-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Veja o que cada papel faz numa sprint"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing, Dicionário do Programador series); oEmbed blocked in this run",
+   "url": "https://www.youtube.com/watch?v=3aCww_1RnL0"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-boundary-test"
+  },
+  "addedAt": "2026-12-08T01:47:06Z"
+ },
+ {
+  "id": "y-cf-design-patterns",
+  "type": "yt",
+  "yt": "J-lHpiu-Twk",
+  "lang": "pt",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Código Fonte TV",
+  "url": "https://www.youtube.com/watch?v=J-lHpiu-Twk",
+  "headline": "Design patterns: soluções prontas pra problemas que sempre voltam",
+  "kicker": "SWE · ARQUITETURA",
+  "published": "2020-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Código Fonte TV"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Repara como cada padrão nasce de um problema repetido"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Código Fonte TV",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing, Dicionário do Programador series); oEmbed blocked in this run",
+   "url": "https://www.youtube.com/watch?v=J-lHpiu-Twk"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "d-24"
+  },
+  "addedAt": "2026-12-08T01:47:06Z"
+ },
+ {
+  "id": "y-sq-mutual-info",
+  "type": "yt",
+  "yt": "eJIp_mgVLwE",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/watch?v=eJIp_mgVLwE",
+  "headline": "Mutual information: how much one variable tells you about another",
+  "kicker": "MLE · FEATURES",
+  "published": "2023-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "StatQuest with Josh Starmer"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch why it catches relationships a correlation would miss"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "StatQuest with Josh Starmer",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing, Clearly Explained series); oEmbed blocked in this run",
+   "url": "https://www.youtube.com/watch?v=eJIp_mgVLwE"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-target-leak"
+  },
+  "addedAt": "2026-12-08T01:47:06Z"
+ },
+ {
+  "id": "y-fs-db-paradigms",
+  "type": "yt",
+  "yt": "W2Z7fbCLSTw",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=W2Z7fbCLSTw",
+  "headline": "7 database paradigms in one sitting",
+  "kicker": "SWE · DATABASES",
+  "published": "2020-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Notice which data shape each database type is built around"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing; fireship.io 'Seven Database Paradigms' lesson); oEmbed blocked in this run",
+   "url": "https://www.youtube.com/watch?v=W2Z7fbCLSTw"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "ds-null"
+  },
+  "addedAt": "2026-12-08T01:47:06Z"
+ },
+ {
+  "id": "y-fs-vector-db",
+  "type": "yt",
+  "yt": "klTvEwg3oJ4",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=klTvEwg3oJ4",
+  "headline": "Vector databases, and why everyone suddenly wants one",
+  "kicker": "MLE · EMBEDDINGS",
+  "published": "2023-01-01T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch how a query becomes a vector and finds its nearest neighbors"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "Web search (youtube.com listing; glasp.co and rosetta.to/u/fireship pages for this ID); oEmbed blocked in this run",
+   "url": "https://www.youtube.com/watch?v=klTvEwg3oJ4"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-knn-cost"
+  },
+  "addedAt": "2026-12-08T01:47:06Z"
+ },
+ {
   "id": "y-3b1b-clt",
   "type": "yt",
   "yt": "zeJD6dqJ5lo",
