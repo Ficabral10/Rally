@@ -1,17 +1,17 @@
 {
  "clips": [
   {
-   "id": "y-fs-bundlers",
+   "id": "y-fs-spark",
    "type": "yt",
-   "yt": "5IG4UmULyoA",
+   "yt": "IELMSD2kdmk",
    "lang": "en",
    "kind": "tech",
    "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=5IG4UmULyoA",
-   "headline": "Webpack, Rollup, Parcel and Snowpack: what a bundler actually does",
-   "kicker": "TECH · TOOLS",
-   "published": "2020-12-01T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=IELMSD2kdmk",
+   "headline": "Apache Spark in 100 seconds",
+   "kicker": "TECH · DATA",
+   "published": "2024-11-19T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -21,15 +21,15 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 595,
-     "cue": "Watch how a dependency graph turns into one shippable file"
+     "end": 199,
+     "cue": "Watch how one job gets split across a cluster"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
-    "duration": 595,
+    "duration": 199,
     "timestamps": "whole-video"
    },
    "playback": {
@@ -37,22 +37,22 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=5IG4UmULyoA"
+    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=IELMSD2kdmk"
    }
   },
   {
-   "id": "y-fs-linux-distros",
+   "id": "y-fs-postgres-stack",
    "type": "yt",
-   "yt": "ShcR4Zfc6Dw",
+   "yt": "3JW732GrMdg",
    "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
+   "kind": "swe",
+   "topic": "SWE",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=ShcR4Zfc6Dw",
-   "headline": "Why Linux has so many distros",
-   "kicker": "TECH · OPEN SOURCE",
-   "published": "2021-03-01T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=3JW732GrMdg",
+   "headline": "Replacing a whole tech stack with Postgres",
+   "kicker": "SWE · DATABASES",
+   "published": "2025-03-04T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -62,15 +62,15 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 502,
-     "cue": "Watch how Debian, Red Hat and Slackware branch into the family tree"
+     "end": 492,
+     "cue": "Watch how many jobs one database can quietly take over"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
-    "duration": 502,
+    "duration": 492,
     "timestamps": "whole-video"
    },
    "playback": {
@@ -78,22 +78,26 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=ShcR4Zfc6Dw"
+    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=3JW732GrMdg"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "ds-null"
    }
   },
   {
-   "id": "y-fs-elastic-fork",
+   "id": "y-fs-libsql",
    "type": "yt",
-   "yt": "tzq4asJegKY",
+   "yt": "PGpL5hYpY1o",
    "lang": "en",
    "kind": "tech",
    "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=tzq4asJegKY",
-   "headline": "Elasticsearch, AWS and the fork: how open source licenses really work",
-   "kicker": "TECH · OPEN SOURCE",
-   "published": "2021-01-25T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=PGpL5hYpY1o",
+   "headline": "SQLite and its fork libSQL",
+   "kicker": "TECH · DATABASES",
+   "published": "2024-11-13T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -103,15 +107,15 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 513,
-     "cue": "Watch what changes when a project swaps Apache 2.0 for SSPL"
+     "end": 269,
+     "cue": "Watch what libSQL adds on top of plain SQLite"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
-    "duration": 513,
+    "duration": 269,
     "timestamps": "whole-video"
    },
    "playback": {
@@ -119,22 +123,22 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=tzq4asJegKY"
+    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=PGpL5hYpY1o"
    }
   },
   {
-   "id": "y-fs-faker-js",
+   "id": "y-fs-prog-myths",
    "type": "yt",
-   "yt": "R6S-b_k-ZKY",
+   "yt": "niWpfRyvs2U",
    "lang": "en",
    "kind": "tech",
    "topic": "TECH",
    "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=R6S-b_k-ZKY",
-   "headline": "What happened to Faker.js, and the dark side of open source",
-   "kicker": "TECH · OPEN SOURCE",
-   "published": "2022-01-10T00:00:00Z",
+   "url": "https://www.youtube.com/watch?v=niWpfRyvs2U",
+   "headline": "7 programming myths that waste your time",
+   "kicker": "TECH · CAREER",
+   "published": "2025-04-29T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
@@ -144,15 +148,15 @@
     {
      "label": "Watch",
      "start": 0,
-     "end": 228,
-     "cue": "Watch how one maintainer broke thousands of builds on purpose"
+     "end": 377,
+     "cue": "Watch which habits are worth dropping"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
     "author": "Fireship",
-    "duration": 228,
+    "duration": 377,
     "timestamps": "whole-video"
    },
    "playback": {
@@ -160,8 +164,49 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "Web search; rosetta.to/u/fireship listing pages 8-10 (ID, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=R6S-b_k-ZKY"
+    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=niWpfRyvs2U"
+   }
+  },
+  {
+   "id": "y-fs-mcp-test",
+   "type": "yt",
+   "yt": "HyzlYwjoXOQ",
+   "lang": "en",
+   "kind": "tech",
+   "topic": "TECH",
+   "publisher": "Fireship",
+   "url": "https://www.youtube.com/watch?v=HyzlYwjoXOQ",
+   "headline": "Model Context Protocol, tested",
+   "kicker": "TECH · AI",
+   "published": "2025-03-31T00:00:00Z",
+   "evergreen": true,
+   "spoiler": false,
+   "match": {
+    "comp": "Fireship"
+   },
+   "moments": [
+    {
+     "label": "Watch",
+     "start": 0,
+     "end": 488,
+     "cue": "Watch how a model plugs into outside tools through MCP"
+    }
+   ],
+   "sources": [],
+   "verify": {
+    "embeddable": "allowlisted",
+    "author": "Fireship",
+    "duration": 488,
+    "timestamps": "whole-video"
+   },
+   "playback": {
+    "provider": "YouTube",
+    "method": "IFrame API"
+   },
+   "discovery": {
+    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=HyzlYwjoXOQ"
    }
   }
  ],

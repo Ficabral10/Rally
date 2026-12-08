@@ -1,5 +1,219 @@
 [
  {
+  "id": "y-fs-mcp-test",
+  "type": "yt",
+  "yt": "HyzlYwjoXOQ",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=HyzlYwjoXOQ",
+  "headline": "Model Context Protocol, tested",
+  "kicker": "TECH · AI",
+  "published": "2025-03-31T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 488,
+    "cue": "Watch how a model plugs into outside tools through MCP"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 488,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=HyzlYwjoXOQ"
+  },
+  "addedAt": "2026-12-08T09:42:39Z"
+ },
+ {
+  "id": "y-fs-prog-myths",
+  "type": "yt",
+  "yt": "niWpfRyvs2U",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=niWpfRyvs2U",
+  "headline": "7 programming myths that waste your time",
+  "kicker": "TECH · CAREER",
+  "published": "2025-04-29T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 377,
+    "cue": "Watch which habits are worth dropping"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 377,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=niWpfRyvs2U"
+  },
+  "addedAt": "2026-12-08T09:42:39Z"
+ },
+ {
+  "id": "y-fs-libsql",
+  "type": "yt",
+  "yt": "PGpL5hYpY1o",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=PGpL5hYpY1o",
+  "headline": "SQLite and its fork libSQL",
+  "kicker": "TECH · DATABASES",
+  "published": "2024-11-13T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 269,
+    "cue": "Watch what libSQL adds on top of plain SQLite"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 269,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=PGpL5hYpY1o"
+  },
+  "addedAt": "2026-12-08T09:42:39Z"
+ },
+ {
+  "id": "y-fs-postgres-stack",
+  "type": "yt",
+  "yt": "3JW732GrMdg",
+  "lang": "en",
+  "kind": "swe",
+  "topic": "SWE",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=3JW732GrMdg",
+  "headline": "Replacing a whole tech stack with Postgres",
+  "kicker": "SWE · DATABASES",
+  "published": "2025-03-04T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 492,
+    "cue": "Watch how many jobs one database can quietly take over"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 492,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=3JW732GrMdg"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "ds-null"
+  },
+  "addedAt": "2026-12-08T09:42:39Z"
+ },
+ {
+  "id": "y-fs-spark",
+  "type": "yt",
+  "yt": "IELMSD2kdmk",
+  "lang": "en",
+  "kind": "tech",
+  "topic": "TECH",
+  "publisher": "Fireship",
+  "url": "https://www.youtube.com/watch?v=IELMSD2kdmk",
+  "headline": "Apache Spark in 100 seconds",
+  "kicker": "TECH · DATA",
+  "published": "2024-11-19T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "Fireship"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": 199,
+    "cue": "Watch how one job gets split across a cluster"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "Fireship",
+   "duration": 199,
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=IELMSD2kdmk"
+  },
+  "addedAt": "2026-12-08T09:42:39Z"
+ },
+ {
   "id": "y-fs-faker-js",
   "type": "yt",
   "yt": "R6S-b_k-ZKY",
