@@ -1,35 +1,34 @@
 {
  "clips": [
   {
-   "id": "y-fs-spark",
+   "id": "y-3b1b-bayes-geometry",
    "type": "yt",
-   "yt": "IELMSD2kdmk",
+   "yt": "HZGCoVF3YvM",
    "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=IELMSD2kdmk",
-   "headline": "Apache Spark in 100 seconds",
-   "kicker": "TECH · DATA",
-   "published": "2024-11-19T00:00:00Z",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+   "headline": "Bayes' theorem as a picture you can't unsee",
+   "kicker": "MLE · PROBABILITY",
+   "published": "2019-12-22T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "Fireship"
+    "comp": "3Blue1Brown"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": 199,
-     "cue": "Watch how one job gets split across a cluster"
+     "end": null,
+     "cue": "Watch evidence shrink the space of possibilities"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "Fireship",
-    "duration": 199,
+    "author": "3Blue1Brown",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -37,85 +36,43 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=IELMSD2kdmk"
-   }
-  },
-  {
-   "id": "y-fs-postgres-stack",
-   "type": "yt",
-   "yt": "3JW732GrMdg",
-   "lang": "en",
-   "kind": "swe",
-   "topic": "SWE",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=3JW732GrMdg",
-   "headline": "Replacing a whole tech stack with Postgres",
-   "kicker": "SWE · DATABASES",
-   "published": "2025-03-04T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
-   },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 492,
-     "cue": "Watch how many jobs one database can quietly take over"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "duration": 492,
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=3JW732GrMdg"
+    "provider": "YouTube channel: 3Blue1Brown (listing via https://rosetta.to/u/3blue1brown/topic/mathematics, ID from thumbnail); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM"
    },
    "follow": {
     "type": "try",
-    "drill": "ds-null"
+    "drill": "dx-rare-screen"
    }
   },
   {
-   "id": "y-fs-libsql",
+   "id": "y-3b1b-gauss-sum",
    "type": "yt",
-   "yt": "PGpL5hYpY1o",
+   "yt": "d_qvLDhkg00",
    "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=PGpL5hYpY1o",
-   "headline": "SQLite and its fork libSQL",
-   "kicker": "TECH · DATABASES",
-   "published": "2024-11-13T00:00:00Z",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=d_qvLDhkg00",
+   "headline": "Why adding two Gaussians gives you another one",
+   "kicker": "MLE · PROBABILITY",
+   "published": "2023-07-11T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "Fireship"
+    "comp": "3Blue1Brown"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": 269,
-     "cue": "Watch what libSQL adds on top of plain SQLite"
+     "end": null,
+     "cue": "Watch the rotation trick that makes it click"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "Fireship",
-    "duration": 269,
+    "author": "3Blue1Brown",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -123,40 +80,43 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=PGpL5hYpY1o"
+    "provider": "YouTube channel: 3Blue1Brown (listing via https://rosetta.to/u/3blue1brown/topic/mathematics, ID from thumbnail); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=d_qvLDhkg00"
+   },
+   "follow": {
+    "type": "try",
+    "drill": "dm-calibration"
    }
   },
   {
-   "id": "y-fs-prog-myths",
+   "id": "y-3b1b-conv-prob",
    "type": "yt",
-   "yt": "niWpfRyvs2U",
+   "yt": "IaSGqQa5O-M",
    "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=niWpfRyvs2U",
-   "headline": "7 programming myths that waste your time",
-   "kicker": "TECH · CAREER",
-   "published": "2025-04-29T00:00:00Z",
+   "kind": "mle",
+   "topic": "MLE",
+   "publisher": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=IaSGqQa5O-M",
+   "headline": "Adding random variables is a convolution",
+   "kicker": "MLE · PROBABILITY",
+   "published": "2023-06-27T00:00:00Z",
    "evergreen": true,
    "spoiler": false,
    "match": {
-    "comp": "Fireship"
+    "comp": "3Blue1Brown"
    },
    "moments": [
     {
      "label": "Watch",
      "start": 0,
-     "end": 377,
-     "cue": "Watch which habits are worth dropping"
+     "end": null,
+     "cue": "Watch two distributions slide across each other"
     }
    ],
    "sources": [],
    "verify": {
     "embeddable": "allowlisted",
-    "author": "Fireship",
-    "duration": 377,
+    "author": "3Blue1Brown",
     "timestamps": "whole-video"
    },
    "playback": {
@@ -164,49 +124,12 @@
     "method": "IFrame API"
    },
    "discovery": {
-    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=niWpfRyvs2U"
-   }
-  },
-  {
-   "id": "y-fs-mcp-test",
-   "type": "yt",
-   "yt": "HyzlYwjoXOQ",
-   "lang": "en",
-   "kind": "tech",
-   "topic": "TECH",
-   "publisher": "Fireship",
-   "url": "https://www.youtube.com/watch?v=HyzlYwjoXOQ",
-   "headline": "Model Context Protocol, tested",
-   "kicker": "TECH · AI",
-   "published": "2025-03-31T00:00:00Z",
-   "evergreen": true,
-   "spoiler": false,
-   "match": {
-    "comp": "Fireship"
+    "provider": "YouTube channel: 3Blue1Brown (listing via https://rosetta.to/u/3blue1brown/topic/mathematics, ID from thumbnail); oEmbed unreachable in this run",
+    "url": "https://www.youtube.com/watch?v=IaSGqQa5O-M"
    },
-   "moments": [
-    {
-     "label": "Watch",
-     "start": 0,
-     "end": 488,
-     "cue": "Watch how a model plugs into outside tools through MCP"
-    }
-   ],
-   "sources": [],
-   "verify": {
-    "embeddable": "allowlisted",
-    "author": "Fireship",
-    "duration": 488,
-    "timestamps": "whole-video"
-   },
-   "playback": {
-    "provider": "YouTube",
-    "method": "IFrame API"
-   },
-   "discovery": {
-    "provider": "rosetta.to/u/fireship topic listings (ID from thumbnail, title, duration); oEmbed unreachable in this run",
-    "url": "https://www.youtube.com/watch?v=HyzlYwjoXOQ"
+   "follow": {
+    "type": "try",
+    "drill": "dv-window-max"
    }
   }
  ],

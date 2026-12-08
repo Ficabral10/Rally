@@ -1,18 +1,16 @@
 {
- "at": "2026-12-08T09:42:39Z",
- "found": 5,
+ "at": "2026-12-08T13:42:24Z",
+ "found": 3,
  "clipsAdded": [
-  "y-fs-spark",
-  "y-fs-postgres-stack",
-  "y-fs-libsql",
-  "y-fs-prog-myths",
-  "y-fs-mcp-test"
+  "y-3b1b-bayes-geometry",
+  "y-3b1b-gauss-sum",
+  "y-3b1b-conv-prob"
  ],
  "storiesAdded": [],
  "dropped": [],
  "expired": 0,
- "inventory": 384,
- "inline": 384,
+ "inventory": 387,
+ "inline": 387,
  "portuguese": 65,
- "build": "run-1208-0942-384"
+ "build": "run-1208-1342-387"
 }

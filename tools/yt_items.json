@@ -1,5 +1,140 @@
 [
  {
+  "id": "y-3b1b-conv-prob",
+  "type": "yt",
+  "yt": "IaSGqQa5O-M",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=IaSGqQa5O-M",
+  "headline": "Adding random variables is a convolution",
+  "kicker": "MLE · PROBABILITY",
+  "published": "2023-06-27T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "3Blue1Brown"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch two distributions slide across each other"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "3Blue1Brown",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: 3Blue1Brown (listing via https://rosetta.to/u/3blue1brown/topic/mathematics, ID from thumbnail); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=IaSGqQa5O-M"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dv-window-max"
+  },
+  "addedAt": "2026-12-08T13:42:24Z"
+ },
+ {
+  "id": "y-3b1b-gauss-sum",
+  "type": "yt",
+  "yt": "d_qvLDhkg00",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=d_qvLDhkg00",
+  "headline": "Why adding two Gaussians gives you another one",
+  "kicker": "MLE · PROBABILITY",
+  "published": "2023-07-11T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "3Blue1Brown"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch the rotation trick that makes it click"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "3Blue1Brown",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: 3Blue1Brown (listing via https://rosetta.to/u/3blue1brown/topic/mathematics, ID from thumbnail); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=d_qvLDhkg00"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dm-calibration"
+  },
+  "addedAt": "2026-12-08T13:42:24Z"
+ },
+ {
+  "id": "y-3b1b-bayes-geometry",
+  "type": "yt",
+  "yt": "HZGCoVF3YvM",
+  "lang": "en",
+  "kind": "mle",
+  "topic": "MLE",
+  "publisher": "3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+  "headline": "Bayes' theorem as a picture you can't unsee",
+  "kicker": "MLE · PROBABILITY",
+  "published": "2019-12-22T00:00:00Z",
+  "evergreen": true,
+  "spoiler": false,
+  "match": {
+   "comp": "3Blue1Brown"
+  },
+  "moments": [
+   {
+    "label": "Watch",
+    "start": 0,
+    "end": null,
+    "cue": "Watch evidence shrink the space of possibilities"
+   }
+  ],
+  "sources": [],
+  "verify": {
+   "embeddable": "allowlisted",
+   "author": "3Blue1Brown",
+   "timestamps": "whole-video"
+  },
+  "playback": {
+   "provider": "YouTube",
+   "method": "IFrame API"
+  },
+  "discovery": {
+   "provider": "YouTube channel: 3Blue1Brown (listing via https://rosetta.to/u/3blue1brown/topic/mathematics, ID from thumbnail); oEmbed unreachable in this run",
+   "url": "https://www.youtube.com/watch?v=HZGCoVF3YvM"
+  },
+  "follow": {
+   "type": "try",
+   "drill": "dx-rare-screen"
+  },
+  "addedAt": "2026-12-08T13:42:24Z"
+ },
+ {
   "id": "y-fs-mcp-test",
   "type": "yt",
   "yt": "HyzlYwjoXOQ",
